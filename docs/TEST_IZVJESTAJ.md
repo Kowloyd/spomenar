@@ -19,7 +19,9 @@ Okruženje: Linux x86-64, GCC 13.3, Release. Naredba: `build/a90tests`. Rezultat
 | ThreadSanitizer, AddressSanitizer, UBSan (dio testova) | bez nalaza |
 | Opterećenje | oko 1-6 % jednog jezgra na 48 kHz; do oko 23 % na 192 kHz za najteže algoritme |
 
-**Nije provjereno:** JUCE omotač i GUI nisu kompajlirani sa stvarnim JUCE-om niti pokrenuti u DAW-u, jer u okruženju nije bilo pristupa mreži. Provjerena je samo sintaksa, prema ručno napisanim zamjenskim zaglavljima. Kompilacija na Windowsu, macOS-u i ARM-u takođe nije rađena. Nije bilo poređenja sa stvarnim uređajem ni probe slušanjem.
+**GitHub Actions (22. 12. 2026):** Windows i Linux su kompajlirani sa stvarnim JUCE-om 8.0.4 (VST3 i samostalna aplikacija) i testovi jezgra prolaze na oba sistema.
+
+**Nije provjereno:** macOS (GitHub nije imao slobodan računar), učitavanje i rad u DAW-u, stvarni izgled GUI-ja, poređenje sa uređajem i proba slušanjem.
 
 ## Impulsni odziv (`python3 Tests/measure.py`)
 
