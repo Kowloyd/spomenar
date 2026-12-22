@@ -1,7 +1,7 @@
 #include "PluginEditor.h"
 
 using namespace a90;
-namespace { constexpr int kW = 1120, kH = 700; }
+namespace { constexpr int kW = 1120, kH = 700, kOuterW = kW + 2 * theme::frame, kOuterH = kH + 2 * theme::frame; }
 
 // One parameter: rotary control, name, value. Right-click: tempo ratio, MIDI learn, default.
 class Knob final : public juce::Component, public juce::SettableTooltipClient
@@ -14,9 +14,9 @@ public:
         name.setText (n, juce::dontSendNotification); name.setJustificationType (juce::Justification::centred); name.setFont (AtriumLook::font (12.0f));
         for (auto* l : { &name, &value }) { l->setBorderSize (juce::BorderSize<int> (0)); l->setMinimumHorizontalScale (0.7f); }
         name.setInterceptsMouseClicks (false, false); value.setInterceptsMouseClicks (false, false);
-        value.setJustificationType (juce::Justification::centred); value.setFont (AtriumLook::font (12.0f)); value.setColour (juce::Label::textColourId, theme::amber);
+        value.setJustificationType (juce::Justification::centred); value.setFont (AtriumLook::font (12.0f)); value.setColour (juce::Label::textColourId, theme::accent);
         dial.setSliderStyle (juce::Slider::RotaryHorizontalVerticalDrag); dial.setTextBoxStyle (juce::Slider::NoTextBox, true, 0, 0);
-        dial.setColour (juce::Slider::rotarySliderFillColourId, info.origin == Origin::Extension ? theme::extension : theme::amber);
+        dial.setColour (juce::Slider::rotarySliderFillColourId, info.origin == Origin::Extension ? theme::extension : theme::accent);
         dial.setDoubleClickReturnValue (true, info.def); dial.setPopupMenuEnabled (false);
         dial.setTitle (juce::String (info.name));
         dial.onValueChange = [this] { if (dial.isMouseButtonDown()) editor.touched (param); };
@@ -65,7 +65,7 @@ public:
     int shown = -1; Preset preset;
     void paint (juce::Graphics& g) override
     {
-        auto r = getLocalBounds(); g.setColour (theme::display); g.fillRoundedRectangle (r.toFloat(), 4.0f); g.setColour (theme::edge); g.drawRoundedRectangle (r.toFloat().reduced (0.5f), 4.0f, 1.0f);
+        auto r = getLocalBounds(); g.setColour (theme::lcd); g.fillRoundedRectangle (r.toFloat(), 4.0f); g.setColour (theme::edge); g.drawRoundedRectangle (r.toFloat().reduced (0.5f), 4.0f, 1.0f);
         r.reduce (14, 8); auto m = r.removeFromRight (190);
         g.setColour (theme::amber); g.setFont (AtriumLook::mono (24.0f)); g.drawText (juce::String::fromUTF8 (preset.name.c_str()), r.removeFromTop (28), juce::Justification::centredLeft);
         g.setFont (AtriumLook::font (13.0f)); g.setColour (theme::amber.withAlpha (0.75f));
@@ -77,7 +77,7 @@ public:
         const float v[] { proc.engine.meters.inL.load(), proc.engine.meters.inR.load(), proc.engine.meters.outL.load(), proc.engine.meters.outR.load() }; const char* n[] { "IN L", "IN R", "OUT L", "OUT R" };
         for (int i = 0; i < 4; ++i)
         {
-            auto row = m.removeFromTop (m.getHeight() / (4 - i)).reduced (0, 3); g.setColour (theme::dim); g.setFont (AtriumLook::font (11.0f)); g.drawText (n[i], row.removeFromLeft (42), juce::Justification::centredLeft);
+            auto row = m.removeFromTop (m.getHeight() / (4 - i)).reduced (0, 3); g.setColour (theme::amber.withAlpha (0.65f)); g.setFont (AtriumLook::font (11.0f)); g.drawText (n[i], row.removeFromLeft (42), juce::Justification::centredLeft);
             const float db = juce::Decibels::gainToDecibels (v[i], -60.0f), x = juce::jlimit (0.0f, 1.0f, (db + 60.0f) / 60.0f); const int cells = 28, w = row.getWidth() / cells;
             for (int k = 0; k < cells; ++k) { const bool on = (float) k / cells < x; g.setColour (on ? (k >= 27 ? juce::Colour (0xffe0482e) : k >= 24 ? juce::Colour (0xffffd84a) : theme::amber) : theme::amber.withAlpha (0.12f)); g.fillRect (row.getX() + k * w, row.getY(), w - 1, row.getHeight()); }
         }
@@ -91,7 +91,7 @@ class AtriumEditor::Browser final : public juce::Component, private juce::ListBo
 public:
     explicit Browser (AtriumProcessor& p) : proc (p)
     {
-        search.setTextToShowWhenEmpty ("Search presets", theme::dim); search.onTextChange = [this] { refill(); }; search.setTitle ("Search presets");
+        search.setTextToShowWhenEmpty ("Search presets", theme::dim); search.onTextChange = [this] { refill(); }; search.setTitle ("Search presets"); search.setJustification (juce::Justification::centredLeft);
         bank.onChange = [this] { refill(); }; bank.setTitle ("Bank"); favs.setClickingTogglesState (true); favs.onClick = [this] { refill(); };
         star.onClick = [this] { const int r = list.getSelectedRow(); if (r >= 0 && r < (int) hits.size()) { const int i = hits[(size_t) r]; proc.library.setFavourite (i, ! proc.library.isFavourite (i)); refill(); } };
         save.onClick = [this] { askSave(); };
@@ -118,15 +118,15 @@ public:
         auto r = getLocalBounds().reduced (8); search.setBounds (r.removeFromTop (26)); r.removeFromTop (4); auto b = r.removeFromTop (26); favs.setBounds (b.removeFromRight (54)); b.removeFromRight (4); bank.setBounds (b);
         r.removeFromTop (4); auto f = r.removeFromBottom (26); r.removeFromBottom (4); const int w = f.getWidth() / 3; star.setBounds (f.removeFromLeft (w).reduced (1, 0)); save.setBounds (f.removeFromLeft (w).reduced (1, 0)); file.setBounds (f.reduced (1, 0)); list.setBounds (r);
     }
-    void paint (juce::Graphics& g) override { g.setColour (theme::panel); g.fillRoundedRectangle (getLocalBounds().toFloat(), 4.0f); }
+    void paint (juce::Graphics& g) override { g.setColour (theme::panel); g.fillRoundedRectangle (getLocalBounds().toFloat(), 4.0f); g.setColour (theme::edge); g.drawRoundedRectangle (getLocalBounds().toFloat().reduced (0.5f), 4.0f, 1.0f); }
 private:
     int getNumRows() override { return (int) hits.size(); }
     void paintListBoxItem (int row, juce::Graphics& g, int w, int h, bool sel) override
     {
         if (row < 0 || row >= (int) hits.size()) return;
         const auto& p = proc.library.all()[(size_t) hits[(size_t) row]];
-        if (sel) { g.setColour (theme::amber.withAlpha (0.22f)); g.fillRect (0, 0, w, h); }
-        g.setFont (AtriumLook::font (13.5f)); g.setColour (sel ? theme::amber : theme::text); g.drawText ((proc.library.isFavourite (hits[(size_t) row]) ? "* " : "") + juce::String::fromUTF8 (p.name.c_str()), 8, 0, w - 90, h, juce::Justification::centredLeft);
+        if (sel) { g.setColour (theme::accent.withAlpha (0.16f)); g.fillRect (0, 0, w, h); }
+        g.setFont (AtriumLook::font (13.5f)); g.setColour (sel ? theme::accent : theme::text); g.drawText ((proc.library.isFavourite (hits[(size_t) row]) ? "* " : "") + juce::String::fromUTF8 (p.name.c_str()), 8, 0, w - 90, h, juce::Justification::centredLeft);
         g.setFont (AtriumLook::font (11.0f)); g.setColour (theme::dim); g.drawText (juce::String (algorithmTable()[(size_t) p.sound.algorithm].shortName), w - 84, 0, 78, h, juce::Justification::centredRight);
     }
     void selectedRowsChanged (int row) override { if (row >= 0 && row < (int) hits.size() && hits[(size_t) row] != proc.currentPreset()) proc.loadPreset (hits[(size_t) row]); }
@@ -175,7 +175,7 @@ public:
             const double v[] { c.lo, c.mid, c.hi };
             for (int k = 0; k < 3; ++k)
             {
-                auto& s = r->pt[k]; s.setSliderStyle (juce::Slider::LinearBar); s.setRange (paramTable()[(size_t) c.dst].min, paramTable()[(size_t) c.dst].max, 0.1); s.setValue (v[k], juce::dontSendNotification); s.setChangeNotificationOnlyOnRelease (true);
+                auto& s = r->pt[k]; s.setSliderStyle (juce::Slider::LinearBar); s.setColour (juce::Slider::textBoxTextColourId, theme::text); s.setColour (juce::Slider::textBoxOutlineColourId, theme::edge); s.setColour (juce::Slider::trackColourId, theme::accent.withAlpha (0.28f)); s.setRange (paramTable()[(size_t) c.dst].min, paramTable()[(size_t) c.dst].max, 0.1); s.setValue (v[k], juce::dontSendNotification); s.setChangeNotificationOnlyOnRelease (true);
                 s.onValueChange = [this, r, i, k] { const double x = r->pt[k].getValue(); edit (i, [k, x] (Patch& q) { (k == 0 ? q.lo : k == 1 ? q.mid : q.hi) = x; }); }; addAndMakeVisible (s);
             }
             r->del.setButtonText ("x"); r->del.onClick = [this, i] { proc.editProgram ([i] (Preset& q) { for (int k = i; k + 1 < q.sound.numPatches; ++k) q.sound.patch[k] = q.sound.patch[k + 1]; --q.sound.numPatches; }); };
@@ -257,8 +257,9 @@ public:
     }
     void paint (juce::Graphics& g) override
     {
-        AtriumLook::brushed (g, getLocalBounds(), theme::graphite); g.setColour (theme::panel); g.fillRoundedRectangle (mainArea.toFloat(), 4.0f); g.fillRoundedRectangle (perfArea.toFloat(), 4.0f);
-        g.setFont (AtriumLook::font (11.5f, true)); for (const auto& q : groups) { g.setColour (theme::aluminium); g.drawText (q.title, q.area, juce::Justification::centredLeft); g.setColour (theme::edge); g.fillRect (q.area.getX() + 190, q.area.getCentreY(), q.area.getWidth() - 190, 1); }
+        AtriumLook::brushed (g, getLocalBounds(), theme::cream); g.setColour (theme::panel); g.fillRoundedRectangle (mainArea.toFloat(), 4.0f); g.fillRoundedRectangle (perfArea.toFloat(), 4.0f);
+        g.setColour (theme::edge); for (const auto& a : { mainArea, perfArea }) g.drawRoundedRectangle (a.toFloat().reduced (0.5f), 4.0f, 1.0f);
+        g.setFont (AtriumLook::font (11.5f, true)); for (const auto& q : groups) { g.setColour (theme::heading); g.drawText (q.title, q.area, juce::Justification::centredLeft); g.setColour (theme::edge); g.fillRect (q.area.getX() + 190, q.area.getCentreY(), q.area.getWidth() - 190, 1); }
     }
     Display display; Browser browser; PatchPanel patches;
 private:
@@ -276,10 +277,22 @@ private:
 AtriumEditor::AtriumEditor (AtriumProcessor& p) : AudioProcessorEditor (p)
 {
     setLookAndFeel (&look); body = std::make_unique<Body> (p, *this); addAndMakeVisible (*body);
-    setResizable (true, true); setResizeLimits (kW * 6 / 10, kH * 6 / 10, kW * 2, kH * 2); getConstrainer()->setFixedAspectRatio ((double) kW / kH); setSize (kW, kH); startTimerHz (24);
+    setResizable (true, true); setResizeLimits (kOuterW * 6 / 10, kOuterH * 6 / 10, kOuterW * 2, kOuterH * 2); getConstrainer()->setFixedAspectRatio ((double) kOuterW / kOuterH); setSize (kOuterW, kOuterH); startTimerHz (24);
 }
 AtriumEditor::~AtriumEditor() { stopTimer(); body.reset(); setLookAndFeel (nullptr); }
-void AtriumEditor::paint (juce::Graphics& g) { g.fillAll (theme::graphite); }
-void AtriumEditor::resized() { if (body) body->setTransform (juce::AffineTransform::scale ((float) getWidth() / (float) kW)); }
+void AtriumEditor::paint (juce::Graphics& g)
+{
+    g.fillAll (theme::cream);
+    // The wood is rendered once per size and pixel density, then only copied.
+    const float density = g.getInternalContext().getPhysicalPixelScaleFactor();
+    const int w = juce::roundToInt ((float) getWidth() * density), h = juce::roundToInt ((float) getHeight() * density);
+    if (wood.getWidth() != w || wood.getHeight() != h) wood = AtriumLook::woodFrame (w, h, juce::roundToInt ((float) (theme::frame * w) / (float) kOuterW));
+    g.drawImage (wood, getLocalBounds().toFloat());
+}
+void AtriumEditor::resized()
+{
+    const float s = (float) getWidth() / (float) kOuterW;
+    if (body) body->setTransform (juce::AffineTransform::translation ((float) theme::frame, (float) theme::frame).scaled (s));
+}
 void AtriumEditor::touched (int id) { if (body) body->display.shown = id; }
 void AtriumEditor::timerCallback() { if (body) body->refresh(); }

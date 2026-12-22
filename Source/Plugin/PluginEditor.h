@@ -18,7 +18,7 @@ private:
     enum Tab { tReverb, tEcho, tStereo, tModulation, tPatches, tExtended, kNumTabs };
     class Body; class Display; class Browser; class PatchPanel;
     void timerCallback() override;
-    AtriumLook look; juce::TooltipWindow tips { this, 700 };
+    AtriumLook look; juce::Image wood; juce::TooltipWindow tips { this, 700 };
     std::unique_ptr<Body> body;
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (AtriumEditor)
 };
