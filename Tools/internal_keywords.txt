@@ -1,0 +1,250 @@
+P0 0.0|Large,Tempo,RandomHall
+P0 0.1|Large,Long,RandomHall
+P0 0.2|Medium,Indoor,RandomHall,Orchestral
+P0 0.3|Small,RandomHall,Orchestral,Short
+P0 0.4|Large,RandomHall,Long,Orchestral
+P0 0.5|Medium,RandomHall,Orchestral,Indoor
+P0 0.6|Small,Short,RandomHall,Orchestral
+P0 0.7|Large,Long,RandomHall,Orchestral
+P0 0.8|Large,Instrument,Cncrt Hall,Orchestral
+P0 0.9|Small,Film-ADR,RandomHall,Orchestral
+P0 1.0|Large,Short,RandomHall,Vocal
+P0 1.1|Medium,Natural,RandomHall,Vocal
+P0 1.2|Short,Natural,RandomHall,Vocal
+P0 1.3|Short,Large,Cncrt Hall,Vocal
+P0 1.4|Vocal,Medium,RandomHall,Long
+P0 1.5|Large,Natural,RandomHall,Vocal
+P0 1.6|Large,Short,RandomHall,Vocal
+P0 1.7|Cncrt Hall,Vocal,Large,Long
+P0 1.8|Medium,Unnatural,RandomHall,Vocal
+P0 1.9|Cncrt Hall,Vocal,Dark,Slap FX
+P0 2.0|RandomHall,Live PA,Large,Long
+P0 2.1|Cncrt Hall,Live PA,Dark,Medium
+P0 2.2|Cncrt Hall,Live PA,Long,Bright
+P0 2.3|RandomHall,Live PA,Unnatural,Dark
+P0 2.4|Ambience,Live PA,Gated,Short
+P0 2.5|Cncrt Hall,Live PA,Spatial,Surround
+P0 2.6|Ambience,Live PA,Gated,Unnatural
+P0 2.7|RandomHall,Live PA,Medium,Bright
+P0 2.8|Medium,Bright,RandomHall,Live PA
+P0 2.9|RandomHall,Live PA,Dark,Medium
+P0 3.0|Cncrt Hall,Instrument,Natural,Acoustic
+P0 3.1|Cncrt Hall,Instrument,Gated,Drums/Perc
+P0 3.2|Instrument,RandomHall,Guitar,Dark
+P0 3.3|Drums/Perc,Small,RandomHall,Instrument
+P0 3.4|Ambience,Instrument,Long,Acoustic
+P0 3.5|Instrument,Large,RandomHall,Gated
+P0 3.6|Ambience,Instrument,Short,Drums/Perc
+P0 3.7|Cncrt Hall,Instrument,Keyboard,Long
+P0 3.8|Cncrt Hall,Instrument,Special FX,Unnatural
+P0 3.9|Instrument,RandomHall,Tempo,Ballad
+P0 4.0|Cncrt Hall,Custom,Dynamic,Unnatural
+P0 4.1|RandomHall,Custom,Bright,Slap FX
+P0 4.2|Cncrt Hall,Custom,Large,Long
+P0 4.3|RandomHall,Custom,Spatial,Tempo
+P0 4.4|Unnatural,Gated,Cncrt Hall,Custom
+P0 4.5|Cncrt Hall,Custom,Indoor,Bright
+P0 4.6|Ambience,Custom,Gated,Short
+P0 4.7|RandomHall,Custom,Tempo,Spatial
+P0 4.8|Cncrt Hall
+P0 4.9|RandomHall
+P1 0.0|Large,Room,Instrument,RandomHall
+P1 0.1|Medium,Room,Instrument,RandomHall
+P1 0.2|Small,Room,Instrument,RandomHall
+P1 0.3|Guitar,Room,Instrument,Ambience
+P1 0.4|Keyboard,Room,Splits,Instrument
+P1 0.5|Large,Chamber,RandomHall,Instrument
+P1 0.6|Small,Chamber,RandomHall,Instrument
+P1 0.7|Room,Instrument,Spatial,Ambience
+P1 0.8|Chamber,Orchestral,Instrument,RandomHall
+P1 0.9|Room,Bright,Instrument,Cncrt Hall
+P1 1.0|Bright,Room,Vocal,Ambience
+P1 1.1|Room,Vocal,Small,RandomHall
+P1 1.2|Dark,Natural,Vocal,Ambience
+P1 1.3|Small,Vocal,Ambience,Ballad
+P1 1.4|Vocal,Ambience,Small,Ballad
+P1 1.5|Large,Vocal,Ambience,Ballad
+P1 1.6|Small,Vocal,Ambience,Custom
+P1 1.7|Large,Vocal,Ambience,Custom
+P1 1.8|Ambience,Natural,Vocal
+P1 1.9|Vocal,Cncrt Hall,Small,Dialog
+P1 2.0|RandomHall,Live PA,Large,Bright
+P1 2.1|RandomHall,Live PA,Medium,Instrument
+P1 2.2|RandomHall,Live PA,Small,Tempo
+P1 2.3|Splits,Live PA,Custom,Large
+P1 2.4|Ambience,Live PA,Gated,Drums/Perc
+P1 2.5|Cncrt Hall,Live PA,Large,Unnatural
+P1 2.6|RandomHall,Live PA,Small,Drums/Perc
+P1 2.7|Ambience,Live PA,Natural,Acoustic
+P1 2.8|Cncrt Hall,Live PA,Short,Spatial
+P1 2.9|Cncrt Hall,Live PA,Instrument,Acoustic
+P1 3.0|Ambience,Drums/Perc,Instrument,Short
+P1 3.1|Cncrt Hall,Drums/Perc,Instrument,Medium
+P1 3.2|Ambience,Drums/Perc,Instrument,Small
+P1 3.3|Ambience,Drums/Perc,Instrument,Medium
+P1 3.4|Ambience,Drums/Perc,Instrument,Medium
+P1 3.5|Ambience,Drums/Perc,Instrument,Short
+P1 3.6|Ambience,Drums/Perc,Instrument,Short
+P1 3.7|Ambience,Drums/Perc
+P1 3.8|Cncrt Hall,Drums/Perc
+P1 3.9|RandomHall,Drums/Perc
+P1 4.0|Plate,Large,Custom,Natural
+P1 4.1|RandomHall,Drums/Perc,Unnatural,Custom
+P1 4.2|Cncrt Hall,Slap FX,Unnatural,Custom
+P1 4.3|Cncrt Hall,Dark,Indoor,Custom
+P1 4.4|Splits,Special FX,Dynamic,Custom
+P1 4.5|Ambience,Spatial,Unnatural,Custom
+P1 4.6|Cncrt Hall,Special FX,Custom,Unnatural
+P1 4.7|Ambience,Dark,Indoor,Custom
+P1 4.8|Cncrt Hall,Spatial,Custom,Unnatural
+P1 4.9|Ambience
+P2 0.0|Plate,Instrument,Large
+P2 0.1|Plate,Instrument
+P2 0.2|Plate,Instrument
+P2 0.3|Plate,Instrument
+P2 0.4|Plate,Instrument,Large
+P2 0.5|Plate,Instrument,Echo,Guitar
+P2 0.6|Plate,Instrument,Guitar
+P2 0.7|Plate,Keyboard,Echo,Tempo
+P2 0.8|Plate,Instrument,Echo,Guitar
+P2 0.9|Plate,Guitar,Echo,Tempo
+P2 1.0|Plate,Vocal,Short
+P2 1.1|Plate,Vocal,Large
+P2 1.2|Plate,Vocal,Small
+P2 1.3|Plate,Vocal,Echo
+P2 1.4|Plate,Vocal,Large
+P2 1.5|Plate,Vocal,Short
+P2 1.6|Plate,Vocal,Bright
+P2 1.7|Plate,Vocal,Echo,Tempo
+P2 1.8|Plate,Vocal,Echo,Tempo
+P2 1.9|Plate,Vocal,Echo,Tempo
+P2 2.0|Plate,Live PA,Bright
+P2 2.1|Plate,Live PA,Bright
+P2 2.2|Plate,Live PA,Gated,Special FX
+P2 2.3|Plate,Live PA,Bright
+P2 2.4|Plate,Live PA,Bright
+P2 2.5|Plate,Large,Dynamic
+P2 2.6|Plate,Live PA,Dark
+P2 2.7|Plate,Live PA,Drums/Perc,Bright
+P2 2.8|Plate,Live PA,Instrument
+P2 2.9|Plate,Live PA,Echo,Tempo
+P2 3.0|Plate,Live PA,Drums/Perc
+P2 3.1|Plate,Live PA,Drums/Perc,Dark
+P2 3.2|Plate,Drums/Perc
+P2 3.3|Plate,Drums/Perc,Short,Dark
+P2 3.4|Plate,Drums/Perc,Small
+P2 3.5|Plate,Drums/Perc,Short
+P2 3.6|Plate,Drums/Perc,Dark,Long
+P2 3.7|Plate,Drums/Perc,Gated
+P2 3.8|Plate,Drums/Perc
+P2 3.9|Ambience,Drums/Perc,Bright
+P2 4.0|Plate,Dark,Instrument,Custom
+P2 4.1|Plate,Spatial,Tempo,Custom
+P2 4.2|Plate,Guitar,Echo,Custom
+P2 4.3|Plate,Spatial,Tempo,Custom
+P2 4.4|Plate,Echo,Instrument,Custom
+P2 4.5|Plate,Instrument,Custom
+P2 4.6|Plate,Echo,Tempo
+P2 4.7|Plate,Spatial,Custom
+P2 4.8|Plate,Echo,Tempo,Custom
+P2 4.9|Plate
+P3 0.0|Cncrt Hall,Indoor,Small
+P3 0.1|Splits,Indoor,Small
+P3 0.2|Ambience,Indoor,Small,Room
+P3 0.3|Ambience,Indoor,Small,Room
+P3 0.4|Ambience,Indoor,Small,Room
+P3 0.5|Ambience,Indoor,Small,Room
+P3 0.6|Cncrt Hall,Indoor,Small,Room
+P3 0.7|Splits,Indoor,Small
+P3 0.8|Ambience,Indoor,Small
+P3 0.9|Ambience,Indoor,Small
+P3 1.0|RandomHall,Indoor,Large,Room
+P3 1.1|Cncrt Hall,Indoor,Large
+P3 1.2|RandomHall,Indoor,Large,Custom
+P3 1.3|Splits,Indoor,Large,Echo
+P3 1.4|Splits,Indoor,Large
+P3 1.5|RandomHall,Indoor,Large
+P3 1.6|Splits,Indoor,Large,Room
+P3 1.7|RandomHall,Indoor,Large
+P3 1.8|Splits,Indoor,Large
+P3 1.9|Splits,Indoor,Large
+P3 2.0|Cncrt Hall,Outdoor,Spatial,Special FX
+P3 2.1|Ambience,Outdoor,Echo
+P3 2.2|Ambience,Outdoor
+P3 2.3|Splits,Outdoor
+P3 2.4|Splits,Outdoor,Large,Long
+P3 2.5|Splits,Outdoor,Indoor
+P3 2.6|Splits,Outdoor,Echo,Custom
+P3 2.7|Cncrt Hall,Outdoor,Custom
+P3 2.8|RandomHall,Outdoor,Custom
+P3 2.9|Splits,Bright,Dark
+P3 3.0|RandomHall,Spatial,Room,Custom
+P3 3.1|Cncrt Hall,Spatial,Special FX,Custom
+P3 3.2|Ambience,Spatial
+P3 3.3|RandomHall,Spatial,Dialog,Custom
+P3 3.4|RandomHall,Spatial,Dialog,Custom
+P3 3.5|RandomHall,Spatial,Custom,Tempo
+P3 3.6|Plate,Spatial,Special FX
+P3 3.7|Plate,Spatial,Special FX
+P3 3.8|Ambience,Spatial,Custom
+P3 3.9|Ambience,Spatial,Indoor,Custom
+P3 4.0|Cncrt Hall,Indoor,Custom
+P3 4.1|RandomHall,Large,Indoor,Custom
+P3 4.2|Cncrt Hall,Indoor,Large,Custom
+P3 4.3|Ambience,Live PA,Indoor,Custom
+P3 4.4|Plate,Custom,MIDI,Tempo
+P3 4.5|Cncrt Hall,Custom,Special FX,Tempo
+P3 4.6|Cncrt Hall,Broadcast,Dialog,Custom
+P3 4.7|RandomHall,Large,Dark,Custom
+P3 4.8|RandomHall,Dialog,Unnatural,Custom
+P3 4.9|Plate,Dialog,Special FX,Custom
+P4 0.0|Splits,Chamber,Room,Mono
+P4 0.1|Chamber,Drums/Perc,Splits
+P4 0.2|Splits,Large,Small,Mono
+P4 0.3|Splits,Large,Mono
+P4 0.4|Large,Drums/Perc,Splits,Mono
+P4 0.5|Splits,Chamber,Keyboard,Mono
+P4 0.6|Splits,Acoustic,Guitar,Mono
+P4 0.7|Splits,Drums/Perc
+P4 0.8|Splits,Drums/Perc,Mono
+P4 0.9|Splits,Drums/Perc,Small,Mono
+P4 1.0|Vocal,Echo,Splits,Stereo
+P4 1.1|Room,Chamber,Splits,Stereo
+P4 1.2|Room,Short,Splits,Stereo
+P4 1.3|Special FX,Drums/Perc,Splits
+P4 1.4|Room,Chamber,Splits,Stereo
+P4 1.5|Splits,Large,Stereo
+P4 1.6|Large,Splits
+P4 1.7|Bright,Splits,Stereo
+P4 1.8|Dark,Room,Splits,Stereo
+P4 1.9|Splits,Echo,Vocal
+P4 2.0|Echo,Tempo,Splits,Live PA
+P4 2.1|Special FX,Echo,Splits,Live PA
+P4 2.2|Room,Splits,Live PA,Stereo
+P4 2.3|Drums/Perc,Stereo,Splits,Live PA
+P4 2.4|Echo,Splits,Live PA,Stereo
+P4 2.5|Splits,Guitar,Live PA,Stereo
+P4 2.6|Echo,Stereo,Splits,Live PA
+P4 2.7|Echo,Mono,Splits,Live PA
+P4 2.8|Splits,Live PA,Splits,Mono
+P4 2.9|Splits,Echo,Live PA,Tempo
+P4 3.0|Splits,Classical,Large,Instrument
+P4 3.1|Guitar,Instrument,Splits,Stereo
+P4 3.2|Instrument,Short,Long,Splits
+P4 3.3|Drums/Perc,Splits
+P4 3.4|Splits,Chamber,Drums/Perc,Instrument
+P4 3.5|Drums/Perc,Keyboard,Splits,Instrument
+P4 3.6|Keyboard,Splits,Instrument
+P4 3.7|Acoustic,Keyboard,Splits,Instrument
+P4 3.8|Keyboard,Instrument,Splits,Mono
+P4 3.9|Instrument,Guitar,Splits,Mono
+P4 4.0|Splits
+P4 4.1|Splits,Special FX,Spatial,Custom
+P4 4.2|Splits,Special FX,Spatial,Custom
+P4 4.3|Splits,Special FX,Custom,Gated
+P4 4.4|Splits,Special FX,Bright,Custom
+P4 4.5|Echo,Special FX,Splits,Custom
+P4 4.6|Slap FX,Guitar,Splits,Custom
+P4 4.7|Echo,Bright,Splits,Custom
+P4 4.8|Echo,Dynamic,Splits,Custom
+P4 4.9|Splits,Custom

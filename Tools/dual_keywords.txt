@@ -1,0 +1,190 @@
+X0 0.0|Large,Custom,Special FX,Splits
+X0 0.1|Bright,Dark,Small,Splits
+X0 0.2|Bright,Dark,Small,Splits
+X0 0.3|Bright,Echo,Large,Splits
+X0 0.4|Mono,Room,Large,Splits
+X0 0.5|Room,Long,Large,Splits
+X0 0.6|Small,Short,Natural,Splits
+X0 0.7|Bright,Large,Long,Splits
+X0 0.8|Bright,Chamber,Natural,Splits
+X0 0.9|Room,Special FX,Splits
+X0 1.0|Acoustic,Mono,Room,Splits
+X0 1.1|Room,Mono,Medium,Splits
+X0 1.2|Gated,Special FX,Unnatural,Splits
+X0 1.3|Bright,Instrument,Special FX,Splits
+X0 1.4|Mono,Gated,Instrument,Splits
+X0 1.5|Guitar,Gated,Mono,Splits
+X0 1.6|Dark,Instrument,Mono,Splits
+X0 1.7|Chamber,Large,Special FX,Splits
+X0 1.8|Echo,Tempo,Guitar,Splits
+X0 1.9|Room,Short,Cascade,Guitar
+X0 2.0|Chamber,Short,Vocal,Splits
+X0 2.1|Bright,Vocal,Dark,Splits
+X0 2.2|Vocal,Mono,Small,Splits
+X0 2.3|Plate,Vocal,Mono,Splits
+X0 2.4|Vocal,Mono,Tempo,Splits
+X0 2.5|Vocal,Echo,Slap FX,Splits
+X0 2.6|Vocal,Room,Short,Cascade
+X0 2.7|Chamber,Indoor,Vocal,Cascade
+X0 2.8|Chamber,Vocal,Small,Cascade
+X0 2.9|Vocal,Room,Echo,Cascade
+X0 3.0|Drums/Perc,Gated,Mono,Splits
+X0 3.1|Gated,Mono,Drums/Perc,Splits
+X0 3.2|Drums/Perc,Gated,Mono,Splits
+X0 3.3|Drums/Perc,Mono,Splits
+X0 3.4|Drums/Perc,Mono,Splits
+X0 3.5|Mono,Drums/Perc,Special FX,Splits
+X0 3.6|Drums/Perc,Mono,Splits
+X0 3.7|Drums/Perc,Mono,Ballad,Splits
+X0 3.8|Drums/Perc,Tempo,Mono,Splits
+X0 3.9|Gated,Drums/Perc,Mono,Splits
+X0 4.0|Bright,Echo,Splits,Slap FX
+X0 4.1|Acoustic,Indoor,Medium,Splits
+X0 4.2|Large,Special FX,Unnatural,Splits
+X0 4.3|Gated,Large,Unnatural,Splits
+X0 4.4|Chamber,Gated,Stereo,Splits
+X0 4.5|Echo,Tempo,Stereo,Splits
+X0 4.6|Special FX,Gated,Mono,Splits
+X0 4.7|Guitar,Ambience,Cascade
+X0 4.8|Mastering,Room,Unnatural,Splits
+X0 4.9|Mono,Special Effects,Unnatural,Splits
+X1 0.0|Bright,Echo,Special FX,Splits
+X1 0.1|Room,Mono,Acoustic,Splits
+X1 0.2|Mono,Instrument,Acoustic,Splits
+X1 0.3|Guitar,Acoustic,Mono,Splits
+X1 0.4|Acoustic,Classical,Orchestral,Splits
+X1 0.5|Acoustic,Instrument,Mono,Splits
+X1 0.6|Room,Short,Small,Cascade
+X1 0.7|Dynamic,Acoustic,Slap FX,Cascade
+X1 0.8|Slap FX,Acoustic,Dynamic,Cascade
+X1 0.9|Indoor,Natural,Acoustic,Splits
+X1 1.0|Bright,Chamber,Gated,Splits
+X1 1.1|Gated,Short,Unnatural,Splits
+X1 1.2|Bright,Indoor,Room,Splits
+X1 1.3|Guitar,Instrument,Mono,Splits
+X1 1.4|Chamber,Instrument,Echo,Cascade
+X1 1.5|Bright,Chamber,Room,Cascade
+X1 1.6|Tempo,Echo,Room,Cascade
+X1 1.7|Gated,Chamber,Short,Cascade
+X1 1.8|Room,Short,Cascade
+X1 1.9|Chamber,Short,Small,Cascade
+X1 2.0|Bright,Dialog,Vocals,Splits
+X1 2.1|Vocal,Instruments,Mono,Splits
+X1 2.2|Plate,Vocal,Mono,Splits
+X1 2.3|Chamber,Natural,Vocal,Cascade
+X1 2.4|Vocal,Gated,Medium,Cascade
+X1 2.5|Vocal,Tempo,Echo,Splits
+X1 2.6|Live PA,Mono,Vocal,Splits
+X1 2.7|Vocal,Room,Small,Cascade
+X1 2.8|Room,Short,Unnatural,Cascade
+X1 2.9|Chamber,Gated,Medium,Cascade
+X1 3.0|Drums/Perc,Live PA,Splits
+X1 3.1|Drums/Perc,Live PA,Mono,Splits
+X1 3.2|Drums/Perc,Vocal,Mono,Splits
+X1 3.3|Drums/Perc,Gated,Mono,Splits
+X1 3.4|Gated,Drums/Perc,Mono,Splits
+X1 3.5|Drums/Perc,Tempo,Room,Splits
+X1 3.6|Live PA,Drums/Perc,Tempo,Splits
+X1 3.7|Drums/Perc,Tempo,Live PA,Splits
+X1 3.8|Drums/Perc,Unnatural,Short,Cascade
+X1 3.9|Chamber,Drums/Perc,Short,Cascade
+X1 4.0|Vocal,Bright,Echo,Splits
+X1 4.1|Vocal,Tempo,Special FX,Splits
+X1 4.2|Gated,Echo,Unnatural,Cascade
+X1 4.3|Mono,Medium,Instrument,Splits
+X1 4.4|Vocal,Long,Special FX,Cascade
+X1 4.5|Bright,Chamber,Room,Cascade
+X1 4.6|Chamber,Gated,Medium,Cascade
+X1 4.7|Chamber,Plate,Mono,Splits
+X1 4.8|Bright,Large,Mono,Splits
+X1 4.9|Plates,Instruments,Large,Splits
+X2 0.0|Dark,Room,Short,Splits
+X2 0.1|Bright,Indoor,Natural,Splits
+X2 0.2|Dialog,Gated,Short,Splits
+X2 0.3|Chamber,Gated,Natural,Splits
+X2 0.4|Gated,Indoor,Unnatural,Splits
+X2 0.5|Bright,Large,Small,Splits
+X2 0.6|Mono,Short,Small,Splits
+X2 0.7|Room,Small,Splits
+X2 0.8|Dialog,Small,Room,Splits
+X2 0.9|Chamber,Room,Large,Cascade
+X2 1.0|Indoor,Mono,Room,Splits
+X2 1.1|Dialog,Chamber,Medium,Splits
+X2 1.2|Chamber,Gated,Large,Splits
+X2 1.3|Chamber,Dialog,Gated,Splits
+X2 1.4|Chamber,Dialog,Gated,Splits
+X2 1.5|Indoor,Natural,Small,Splits
+X2 1.6|Indoor,Room,Splits
+X2 1.7|Room,Medium,Splits
+X2 1.8|Chamber,Room,Medium,Cascade
+X2 1.9|Chamber,Room,Indoor,Cascade
+X2 2.0|Room,Bright,Large,Splits
+X2 2.1|Chamber,Gated,Unnatural,Splits
+X2 2.2|Chamber,Gated,Large,Splits
+X2 2.3|Chamber,Gated,Large,Splits
+X2 2.4|Film-ADR,Mono,Large,Splits
+X2 2.5|Large,Special FX,Long,Cascade
+X2 2.6|Chamber,Room,Long,Cascade
+X2 2.7|Chamber,Room,Small,Cascade
+X2 2.8|Chamber,Large,Small,Splits
+X2 2.9|Room,Large,Bright,Splits
+X2 3.0|Ambience,Special FX,Splits
+X2 3.1|Drums/Perc,Mono,Unnatural,Splits
+X2 3.2|Large,Long,Mono,Splits
+X2 3.3|Chamber,Room,Large,Cascade
+X2 3.4|Chamber,Room,Short,Cascade
+X2 3.5|Chamber,Room,Bright,Cascade
+X2 3.6|Chamber,Room,Bright,Cascade
+X2 3.7|Room,Small,Mono,Splits
+X2 3.8|Chamber,Natural,Room,Cascade
+X2 3.9|Small,Mono,Bright,Splits
+X2 4.0|Special FX,Large,Cascade
+X2 4.1|Special FX,Splits
+X2 4.2|Chamber,Short,Long,Cascade
+X2 4.3|Chamber,Gated,Unnatural,Cascade
+X2 4.4|Custom,Special FX,Mono,Splits
+X2 4.5|Large,Special FX,Dialog,Cascade
+X2 4.6|Large,Special FX,Cascade
+X2 4.7|Special FX,Mono,Cascade
+X2 4.8|Room,Natural,Mono,Splits
+X2 4.9|Chamber,Echo,Unnatural,Cascade
+X3 0.0|Small,Short,Surround
+X3 0.1|Small,Tempo,Surround,Drums/Perc
+X3 0.2|Chamber,Surround,Tempo
+X3 0.3|Drums/Perc,Chamber,Surround
+X3 0.4|Chamber,Indoor,Surround
+X3 0.5|Indoor,Chamber,Surround,Splits
+X3 0.6|Indoor,Natural,Surround,Splits
+X3 0.7|Chamber,Dialog,Surround,Splits
+X3 0.8|Dark,Medium,Surround
+X3 0.9|Small,Dialog,Surround
+X3 1.0|Chamber,Orchestral,Surround,Splits
+X3 1.1|Large,Surround,Vocal,Splits
+X3 1.2|Large,Long,Surround
+X3 1.3|Chamber,Surround
+X3 1.4|Chamber,Surround
+X3 1.5|Chamber,Indoor,Surround,Splits
+X3 1.6|Chamber,Long,Surround,Cascade
+X3 1.7|Chamber,Indoor,Surround,Natural
+X3 1.8|Large,Surround,Long
+X3 1.9|Chamber,Dialog,Surround,Splits
+X3 2.0|Large,Surround,Drums/Perc,Splits
+X3 2.1|Large,Surround,Tempo,Splits
+X3 2.2|Dynamic,Chamber,Surround,Special FX
+X3 2.3|Chamber,Bright,Surround,Unnatural
+X3 2.4|Surround,Vocal,Echo,Unnatural
+X3 2.5|Surround,Unnatural,Echo,Unnatural
+X3 2.6|Chamber,Tempo,Surround,Drums/Perc
+X3 2.7|Long,Dialog,Surround,Tempo
+X3 2.8|Long,Special FX,Surround,Slap FX
+X3 2.9|Dialog,Special FX,Surround
+X3 3.0|Film-ADR,Surround,Special FX,Splits
+X3 3.1|Drums/Perc,Chamber,Surround
+X3 3.2|Chamber,Special FX,Surround
+X3 3.3|Large,Special FX,Surround
+X3 3.4|Large,Long,Surround,Special FX
+X3 3.5|Large,Dark,Surround,Long
+X3 3.6|Special FX,Surround,Dialog
+X3 3.7|Special FX,Surround,Dialog
+X3 3.8|Large,Guitar,Surround,Long
+X3 3.9|Short,Surround

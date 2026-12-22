@@ -1,0 +1,250 @@
+P0 0.0|Deep Blue|RH|s38.3 rt2.1 warm sh32 sp42 pd16 r36/34/6||Decay
+P0 0.1|Large Hall|RH|s46 rt2.9 warm sh52 sp60 pd24 r14/20/0||Decay
+P0 0.2|Medium Hall|RH|s30 rt1.9 neu sh36 sp42 pd16||Decay
+P0 0.3|Small Hall|RH|s19 rt1.1 bri sh18 sp28 pd8||PreDelay
+P0 0.4|L Hall+Stage|RH|s46 rt2.9 warm sh52 sp60 pd30 r22/31/10||Refl+ReflDly:Stage Size
+P0 0.5|M Hall+Stage|RH|s30 rt1.9 neu sh36 sp42 pd22 r17/24/10||Refl+ReflDly:Stage Size
+P0 0.6|S Hall+Stage|RH|s19 rt1.1 bri sh18 sp28 pd14 r11/16/10||Refl+ReflDly:Stage Size
+P0 0.7|Gothic Hall|RH|s56 rt4.4 hc4.2 cut9 lo1.2 sh48 sp62 pd30||Decay
+P0 0.8|Concert Hall|CH|s38 rt2.7 dark sh42 sp54 pd20 r26/37/9 d92||Decay
+P0 0.9|Small Church|RH|s22 rt1.5 warm sh26 sp34 pd6||Decay
+P0 1.0|Choir Hall|RH|s29 rt2.3 dark sh38 sp50 pd32 r28/39/10||Decay
+P0 1.1|Vocal Hall|RH|s26 rt1.3 neu lo.8 sh16 sp26 pd18 d60||Live
+P0 1.2|Vocal Hall2|RH|s40 rt2.6 hc4.5 cutF lo.8 sh24 sp38 pd34 d64||Live
+P0 1.3|VocalConcert|CH|s66 rt3.2 warm sh40 sp60 pd26 r34/47/8||PreDelay+DecayLvl:Seating
+P0 1.4|Rise'n Hall|RH|s52 rt0.9 neu sh92 sp88 pd20 r180/240/9||Decay
+P0 1.5|Good Ol'Verb|RH|s30 rt2.0 neu sh34 sp44 pd14||Live+Size:Attitude
+P0 1.6|Deep Verb|RH|s54 rt4.2 warm sh44 sp58 pd22 spin34||Decay
+P0 1.7|Vocal Magic|CH|s28 rt1.2 bri lo.8 sh28 sp34 pd22||Decay
+P0 1.8|Wide Vox|RH|s26 rt1.4 neu sh24 sp34 pd12|ow60 y13/21/12|Width:Width Arc
+P0 1.9|Slap Hall|CH|s34 rt1.8 dark sh44 sp40 pd60 r84/126/12||Decay
+P0 2.0|Live Arena|RH|s72 rt2.8 warm lo.8 sh46 sp62 pd30||PreDelay+DecayLvl:Seating
+P0 2.1|Real Hall|CH|s21 rt1.4 bri sh22 sp30 pd8||Decay
+P0 2.2|Great Hall|CH|s42 rt2.4 neu sh36 sp48 pd18||Decay
+P0 2.3|Brick Wallz|RH|s44 rt0.45 bri sh78 sp74 pd4|ow58|Decay
+P0 2.4|Cannon Gate|AM|s28 rt0.9 bri pd2|dl-6|Decay
+P0 2.5|Spatial Hall|CH|s40 rt2.7 warm sh40 sp52 pd18|lfo1:0.22:0 p:LFO1>SpEQ.Gain:-30,0,60 p:LFO1>OutWidth:25,48,72|Decay
+P0 2.6|Nonlin Wrhse|AM|s76 rt0.3 neu pd6|dl-12|DecayLvl
+P0 2.7|Sizzle Hall|RH|s20 rt1.2 vbri sh12 sp20 pd4||Decay
+P0 2.8|Bright Hall|RH|s32 rt1.8 vbri sh28 sp38 pd12||RtHC:Tail Brightness
+P0 2.9|Utility Hall|RH|s48 rt2.4 dull lo1 sh34 sp50 pd16||Decay
+P0 3.0|Horns Hall|CH|s60 rt2.8 warm sh40 sp56 pd26||Live:Timbre
+P0 3.1|Snare Gate|CH|s24 rt0.35 neu sh60 sp70 pd0|exp:-30:6 ar:4:220 p:AREnv>RvbOutLvl:0,18,25|Release:Release & Threshold
+P0 3.2|Guitar Cave|RH|s46 rt2.6 warm sh36 sp48 pd140 e310/465/42 r155/310/11||Decay
+P0 3.3|Drum Cave|RH|s30 rt1.0 warm sh24 sp36 pd8 r41/57/10||Decay
+P0 3.4|Saxy Hangar|AM|s74 rt3.4 warm lo.8 sh42 sp64 pd40|ow50|Width:Out Width
+P0 3.5|Gated Hall|RH|s40 rt0.4 neu sh66 sp80 pd4||Size:Room Size
+P0 3.6|For The Toms|AM|s44 rt1.5 dark pd4 d95|dl-2|Live+Size:Room Type
+P0 3.7|Synth Hall|CH|s52 rt4.6 neu sh46 sp56 pd18 spin36||Decay
+P0 3.8|ShortReverse|CH|s36 rt0.3 neu sh100 sp62 pd0|mix100|Shape
+P0 3.9|GtrBalladBPM|RH|s30 rt2.0 warm sh30 sp40 pd20 rb.5/.75/11 eb1/1/28||HighCut
+P0 4.0|Tidal Hall|CH|s50 rt3.4 warm sh44 sp56 pd18|lfo1:0.15:0 p:LFO1>A.HighCut:4,8,15 p:LFO1>OutWidth:10,45,85|LFO1:LFO1 Rate
+P0 4.1|Dream Hall|RH|s54 rt4.0 vbri sh42 sp58 pd26 r210/330/11|lfo1:0.4:6 lfo2:0.3:6 p:LFO1>A.Reflect.LvlL:4,10,13 p:LFO2>A.Reflect.LvlR:13,10,4|LFO1+LFO2:LFO1 & LFO2 Rates
+P0 4.2|PumpVerb|CH|s36 rt1.1 neu sh54 sp58 pd0|comp:-34:8 exp:-42:3|Decay
+P0 4.3|PanHallBPM|RH|s34 rt2.2 neu sh34 sp44 pd14|lfo1:b4:0 p:LFO1>OutWidth:15,45,80|Tempo:Tap Rate
+P0 4.4|Utility Verb|CH|s28 rt1.7 neu sh30 sp38 pd12||Width:Out Width
+P0 4.5|Museum Hall|CH|s44 rt2.6 bri sh20 sp42 pd14 r33/45/10||Live:Reflective Material
+P0 4.6|Nonlinear#1|AM|s60 rt0.25 neu pd2 d95|dl-14|Size:Room Size
+P0 4.7|Tap BrickBPM|RH|s30 rt0.8 bri sh58 sp50 pd4 rb.25/.5/12|lfo1:b2:5 p:LFO1>A.MidRt:0,12,30 p:LFO1>OutWidth:15,45,90|Tempo:Tap Rate
+P0 4.8|Gen. Concert|CH|s36 rt2.2 neu sh32 sp44 pd16||-
+P0 4.9|Gen. RHall|RH|s36 rt2.2 neu sh32 sp44 pd16||-
+P1 0.0|Large Room|RH|s26 rt1.1 neu sh24 sp48 pd4 d95|dl-4|Decay
+P1 0.1|Medium Room|RH|s18 rt0.8 neu sh22 sp42 pd3 d95|dl-4|Decay
+P1 0.2|Small Room|RH|s11 rt0.5 neu sh20 sp38 pd2 d92|dl-4|Decay
+P1 0.3|Guitar Room|AM|s5 rt0.12 bri sh8 sp20 pd0|dl-3|HighCut
+P1 0.4|Organ Room|CR|s30 rt1.8 warm lo1.5 sh30 sp40 pd10|s14 rt0.9 warm sh26 sp40 pd4;route2|LowRt:Low Rt
+P1 0.5|LargeChamber|RH|s38 rt2.0 neu sh46 sp62 pd10||Decay
+P1 0.6|SmallChamber|RH|s15 rt0.9 neu sh42 sp54 pd4||Decay
+P1 0.7|SpinningRoom|AM|s22 rt1.3 neu sh28 sp46 pd4|dl-2 lfo1:0.35:3 p:LFO1>OutWidth:0,180,360|LFO1:Speed
+P1 0.8|Wide Chamber|RH|s48 rt2.6 dark sh38 sp58 pd18|ow55|Decay
+P1 0.9|Tiled Room|CH|s9 rt0.9 vbri lo.6 sh8 sp24 pd0 d60|dl0|RtHC:Rt HC
+P1 1.0|Brite Vocal|AM|s16 rt0.9 vbri lo.8 sh16 sp32 pd36|dl-3|HighCut
+P1 1.1|Vocal Space|RH|s9 rt0.35 neu sh40 sp60 pd4|dl-6|Size
+P1 1.2|Vocal Amb|AM|s8 rt0.3 warm sh24 sp40 pd2|dl-9|Diff
+P1 1.3|VerySmallAmb|AM|s5 rt0.18 warm sh20 sp30 pd0|dl-9 ow40|Width
+P1 1.4|S VocalSpace|AM|s10 rt0.45 neu sh26 sp44 pd4 d92|dl-8|HighCut
+P1 1.5|L VocalSpace|AM|s20 rt0.8 neu sh28 sp50 pd8 d92|dl-8|HighCut
+P1 1.6|S Vocal Amb|AM|s7 rt0.28 neu sh22 sp36 pd1|dl-8|Diff;C1=Size+Live:Studio
+P1 1.7|L Vocal Amb|AM|s15 rt0.5 neu sh24 sp46 pd3|dl-8|Diff;C1=Size+Live:Studio
+P1 1.8|AmbientSus|AM|s17 rt1.5 warm sh30 sp48 pd10|dl-3 y21/33/9|Size
+P1 1.9|Vocal Booth|CH|s4 rt0.06 warm sh4 sp8 pd0 d50|dl-12|Size+RtHC:Walls/Size
+P1 2.0|LargeSpace|RH|s30 rt1.5 neu lo.8 sh30 sp56 pd8|dl-3|Decay
+P1 2.1|Med. Space|RH|s16 rt0.9 warm sh26 sp42 pd4|dl-4|Decay
+P1 2.2|Delay Space|RH|s18 rt0.6 neu sh18 sp36 pd2|dl-8 y180/270/12|Decay
+P1 2.3|BigBoom Room|CR|s34 rt2.2 dark lo3 x180 sh30 sp50 pd4 d95|s20 rt1.4 warm lo2 sh20 sp40 pd2;route2|Blend
+P1 2.4|Tight Space|AM|s12 rt0.25 bri sh50 sp62 pd0|dl-2 exp:-36:3|PreDelay+DecayLvl:Proximity
+P1 2.5|Reflect Room|CH|s36 rt3.2 neu sh50 sp76 pd20 r95/140/10||Size:Arena Size
+P1 2.6|RockRoom|RH|s20 rt0.9 hcF cutF lo1 sh14 sp34 pd0|dl-1|Live
+P1 2.7|Real Room|AM|s15 rt0.6 warm sh22 sp42 pd2|dl-6|Size
+P1 2.8|Spatial Bass|CH|s22 rt1.1 bri lo1.2 sh24 sp44 pd4|dl-3 beq9|HighCut
+P1 2.9|Great Room|CH|s19 rt1.1 warm lo1.2 sh24 sp46 pd3|dl-4|Live
+P1 3.0|Drum Room|AM|s18 rt1.0 dark lo1.2 sh18 sp38 pd0 d96|dl-1|Size
+P1 3.1|Snare Trash|CH|s34 rt0.5 bri sh34 sp58 pd0|dl0 beq8|RtHC:Rt HC
+P1 3.2|MetallicRoom|AM|s4 rt0.35 vbri sh2 sp4 pd0 d20|dl0|DecayLvl
+P1 3.3|Slap Place|AM|s18 rt2.4 dark sh20 sp40 pd55|dl0|PreDelay
+P1 3.4|PercussPlace|AM|s17 rt1.2 neu lo1.2 sh12 sp34 pd2|dl0|DecayLvl
+P1 3.5|PercussRoom|AM|s13 rt0.9 neu lo1.2 sh12 sp30 pd1|dl0|DecayLvl
+P1 3.6|Room 4 Drums|AM|s14 rt0.6 neu lo1.5 sh16 sp36 pd0 d95|dl0|DecayLvl
+P1 3.7|Sloppy Place|AM|s24 rt0.8 neu sh60 sp70 pd12|dl-2 y42/63/10|Spread+PreDelay:Sloppiness
+P1 3.8|WideSlapDrum|CH|s16 rt0.7 bri sh20 sp38 pd2|dl-3 ow55 y96/128/11|Width+DryLvl:Spatial Enhance
+P1 3.9|InverseDrums|RH|s36 rt0.1 neu sh100 sp70 pd0|dl-18 mix100|Spread
+P1 4.0|PCM 60 Room|PL|s17 rt1.2 neu sh18 sp36 pd4|y120/180/9|Decay:Reverb Time;C1=Size:Size;C2=Contour:Contour;C3=Shape:Backwards;C4=DryLvl:Echoes
+P1 4.1|InverseRoom2|RH|s42 rt0.12 neu sh96 sp80 pd0|dl-14 mix100|Width;C1=Spread:Build Time;C2=Live:Liveness
+P1 4.2|BeeBeeSlapz|CH|s34 rt3.6 neu sh40 sp66 pd30 r240/360/12||Refl:Feedback
+P1 4.3|Storeroom|CH|s14 rt0.8 neu sh16 sp36 pd1|dl-2|Decay-+Live-:Amount of Boxes;C1=Size:Size
+P1 4.4|Split Rooms|CR|s44 rt2.4 bri sh34 sp54 pd16|s10 rt0.4 neu sh18 sp30 pd2;route2 ar:30:500 p:AREnv>A.InLvl:15,11,0|Blend:Reverb Balance
+P1 4.5|Spatial Room|AM|s24 rt1.6 warm pd6|dl-1 lfo1:0.25:0 lfo2:0.17:5 p:LFO1>OutWidth:10,50,95 p:LFO2>A.HighCut:8,11,15|LFO1:Spatial Movement;C1=Width:Width;C2=LFO2:Tone Rate
+P1 4.6|Hole Room|CH|s26 rt1.6 warm sh30 sp38 pd6 d98||Decay
+P1 4.7|Storage Tank|AM|s5 rt3.8 dark cut6 pd0 d10 spin4|dl0|Size+Live:Fullness/Size
+P1 4.8|StrangePlace|CH|s7 rt0.5 neu sh20 sp30 pd2 spin42|beq10 ow70|Spin:Chorus
+P1 4.9|Gen. Ambi|AM|s18 rt0.9 neu sh24 sp42 pd4|dl-4|-
+P2 0.0|Just Plate|PL|s22 rt1.8 neu sh14 sp20 pd4||Live
+P2 0.1|Rich Plate|PL|s26 rt2.4 bri sh18 sp28 pd6 d95||Decay
+P2 0.2|Gold Plate|PL|s30 rt3.6 hc6.5 cut13 sh16 sp26 pd6||Size+Decay:Size & Decay
+P2 0.3|Plate4Brass|PL|s24 rt1.9 warm sh24 sp30 pd14||RtHC:Rt HC
+P2 0.4|Rock Plate|PL|s36 rt2.0 dark lo2 sh18 sp28 pd4||Width:Out Width
+P2 0.5|Eko Plate|PL|s24 rt2.2 bri sh18 sp26 pd30 e190/285/38||EchoDly:Mstr Delay
+P2 0.6|A.Gtr Plate|PL|s28 rt2.3 neu sh64 sp60 pd10|y28/41/8|DryLvl:Dly Lvls
+P2 0.7|SynthLdBPM|PL|s24 rt2.0 neu sh20 sp28 pd12|yb.75/1/12|DryLvl:Delay Lvl
+P2 0.8|Floyd Wash|PL|s40 rt4.8 warm sh40 sp50 pd220 e440/660/52|iw45 ow55|InOutWidth:In Width:OutWidth
+P2 0.9|GtrPlateBPM|PL|s24 rt1.9 dark sh20 sp28 pd10|yb.5/.75/11|DryLvl:Dry Dly
+P2 1.0|Vocal Plate|PL|s16 rt1.2 neu lo.8 sh12 sp18 pd14 d35||Decay
+P2 1.1|Vocal Plate2|PL|s34 rt1.8 neu lo.8 sh20 sp30 pd20||Live
+P2 1.2|SmVoxPlate|PL|s12 rt1.0 bri lo.6 sh10 sp16 pd10||Decay
+P2 1.3|VoclEkoPlate|PL|s36 rt2.2 dark sh22 sp32 pd44 e160/220/22||PreDelay
+P2 1.4|Choir Plate|PL|s38 rt3.6 warm sh36 sp44 pd26||Size+Live:Choir Size & Type
+P2 1.5|Multi Vox|PL|s10 rt0.7 neu sh12 sp18 pd12|y17/26/9|Size+Decay:Size & Decay
+P2 1.6|Bright Vox|PL|s38 rt3.4 vbri lo.8 sh20 sp32 pd18||Live-:Darkknob
+P2 1.7|VoclEcho BPM|PL|s26 rt1.8 neu sh22 sp30 pd20 eb.5/.75/30|yb.5/.5/9|DryPan:Dry Signal Pan
+P2 1.8|VocalTapBPM|PL|s26 rt1.8 neu sh22 sp30 pd20 eb.75/1/32|yb.75/.25/9|RvbOut:Reverb Level
+P2 1.9|VocalTapBPM2|PL|s26 rt1.8 neu sh22 sp30 pd20 eb1/1/32|yb1/1/9|Size
+P2 2.0|Live Plate|PL|s24 rt1.7 bri lo.4 x320 sh12 sp20 pd6||Decay
+P2 2.1|Clean Plate|PL|s22 rt1.6 neu sh12 sp20 pd6 d60||Diff
+P2 2.2|Live Gate|PL|s40 rt0.12 bri sh50 sp90 pd0|dl-14|Shape:Gate or Inverse
+P2 2.3|Bright Plate|PL|s12 rt0.8 vbri lo.6 sh10 sp16 pd4||Live
+P2 2.4|Hot Plate|PL|s24 rt1.9 vbri sh14 sp22 pd6||Live:Plate Temperature
+P2 2.5|Ever Plate|PL|s26 rt2.4 neu sh30 sp40 pd8|p:EnvLR>Attack:10,55,95 p:EnvLR>A.Spread:240,120,20|Decay
+P2 2.6|Warm Plate|PL|s24 rt2.0 warm sh18 sp26 pd8||Decay
+P2 2.7|Live Drums|PL|s22 rt0.8 neu sh8 sp16 pd0||HighCut
+P2 2.8|Great Plate|PL|s24 rt2.0 hc5 cut10 sh16 sp24 pd6||Decay
+P2 2.9|PlateDlyBPM|PL|s24 rt2.0 neu sh18 sp26 pd8|yb.5/1/13|RvbOut:Reverb Lvl
+P2 3.0|Big Drums|PL|s26 rt1.6 neu lo1.5 sh14 sp24 pd2 d96||Size
+P2 3.1|Drum Plate|PL|s38 rt3.0 dark lo1.5 sh16 sp28 pd2 d96||Decay
+P2 3.2|Fat Drums|PL|s26 rt1.8 dark lo2 sh70 sp60 pd0||Shape:Reverb Attack
+P2 3.3|Cool Plate|PL|s14 rt0.7 dull sh10 sp18 pd0||Live
+P2 3.4|Tight Plate|PL|s9 rt0.45 neu sh8 sp14 pd0 d60||Decay
+P2 3.5|Short Plate|PL|s18 rt0.9 bri sh10 sp18 pd0||Decay
+P2 3.6|Dark Plate|PL|s30 rt3.2 dark sh18 sp30 pd4 d92||Diff
+P2 3.7|Plate Gate|PL|s38 rt0.1 neu sh46 sp85 pd0 d95|dl-16|PreDelay
+P2 3.8|Plate Gate 2|PL|s34 rt0.14 warm lo1.5 sh56 sp80 pd0 d98|dl-12|Size
+P2 3.9|Bongo Plate|AM|s20 rt1.1 warm lo1.2 sh12 sp22 pd2||Diff
+P2 4.0|Plate 90|PL|s26 rt2.2 dark sh18 sp28 pd6||Live+Decay:Attitude
+P2 4.1|WhatTheHeck?|PL|s28 rt2.8 neu sh22 sp32 pd6|lfo1:b1:0 lfo2:0.5:5 p:LFO1>A.HighCut:2,7,15 p:LFO2>OutWidth:0,45,100|LFO2
+P2 4.2|GtrDlyPlate|PL|s22 rt1.6 neu sh18 sp24 pd10 rvb8|y280/420/13|DryDly:Delay Separation
+P2 4.3|Patterns BPM|PL|s24 rt1.4 neu sh18 sp24 pd6 eb.75/.5/35 rb.25/.75/11|lfo1:b4:5 p:LFO1>OutWidth:0,60,180 p:LFO1>A.Reflect.LvlL:15,11,3|LFO1:LFO Rate
+P2 4.4|MultPlateDly|PL|s24 rt1.8 neu sh18 sp26 pd8 e250/375/40 r125/250/11||EchoDly:Tap Delay Speed;C1=Width:Width;C2=Fbk:Feedback;C3=Refl:Taps
+P2 4.5|MonoOrStereo|PL|s24 rt1.9 neu sh16 sp24 pd6|iw45 ow45|Width:Mono or Stereo
+P2 4.6|TapDelayBPM|PL|s18 rt1.2 neu sh14 sp20 pd0 eb1/.75/45 rb1/.75/13 rvb6||Fbk:Eko Feedback Decay
+P2 4.7|Spatial Plate|PL|s26 rt2.4 neu sh20 sp30 pd8|lfo1:0.3:0 lfo2:0.21:0 p:LFO1>InWidth:85,45,5 p:LFO2>OutWidth:5,45,85|LFO1+LFO2:LFO 1 & 2
+P2 4.8|PanEkoBPM|PL|s24 rt1.8 neu sh18 sp26 pd8 rb.5/.5/11|lfo1:b2:0 p:LFO1>A.Reflect.LvlL:0,11,15 p:LFO1>A.Reflect.LvlR:15,11,0|LFO1:Panning Speed;C1=InOutWidth:Spatial
+P2 4.9|Gen. Plate|PL|s24 rt1.8 neu sh16 sp24 pd6||-
+P3 0.0|Cabin Fever|CH|s7 rt0.14 dull sh10 sp22 pd0|dl-8 ow18|Decay
+P3 0.1|Echo/Kitchen|CR|s10 rt0.3 neu pd0 rvb0 rb.5/.75/14 eb1/1/35|s6 rt0.4 vbri lo.6 sh6 sp14 pd0 d50;route2|Blend
+P3 0.2|HardwoodRoom|AM|s12 rt0.6 bri lo.8 sh12 sp30 pd1|dl-3|Size
+P3 0.3|MeetingRoom|AM|s16 rt0.7 warm pd46|dl-1|Decay
+P3 0.4|Locker Room|AM|s11 rt0.9 bri lo.8 sh8 sp24 pd0 d55|dl0|Decay
+P3 0.5|Living Room|AM|s9 rt0.3 warm sh18 sp32 pd1|dl-6 ow30|Size
+P3 0.6|Bedroom|CH|s6 rt0.18 dull hc2 cut5 sh14 sp26 pd0|dl-7 ow32|Size
+P3 0.7|Dual Closets|CR|s4 rt0.25 bri sh6 sp10 pd0 d40|s4 rt0.07 dull sh6 sp10 pd0;route2|Blend
+P3 0.8|Phone Booth|AM|s4 rt0.12 bri lo.4 sh2 sp8 pd0 d30|dl-2 ow16 y3/5/9|Size;C1=PreDelay+DryDly+DryLvl:Booth
+P3 0.9|Coffin|AM|s4 rt0.08 dark sh2 sp6 pd0 d30|dl-3 ow12 y2/3/8|DryLvl:Mix
+P3 1.0|MetalChamber|RH|s14 rt0.7 vbri lo2 sh4 sp14 pd0 d20 spin5||Decay
+P3 1.1|Stairwell|CH|s18 rt1.6 bri lo.8 sh8 sp24 pd4 d45 r38/57/11||Size+Decay+Refl:Number Of Floors
+P3 1.2|Make-A-Space|RH|s18 rt0.9 neu sh20 sp40 pd2|dl-2|Decay+Size;C1=Live:Liveness
+P3 1.3|Dly/Hallway|CR|s10 rt0.3 neu pd0 rvb0 r180/360/13 e360/360/40|s26 rt1.5 bri sh10 sp30 pd4 d50;route2|Blend
+P3 1.4|LectureHalls|CR|s28 rt1.9 bri sh16 sp36 pd10|s28 rt0.9 warm sh22 sp42 pd10;route2|Blend
+P3 1.5|Dance Hall|RH|s30 rt1.4 hc6 cut12 sh26 sp38 pd10||Decay
+P3 1.6|Ballrooms|CR|s30 rt1.7 neu sh14 sp34 pd8 r23/35/11|s30 rt1.7 warm sh36 sp50 pd8;route2|Blend
+P3 1.7|Empty Club|RH|s22 rt1.5 neu sh18 sp32 pd8 r31/52/10|y74/98/8|Decay
+P3 1.8|NYC Clubs|CR|s24 rt1.2 neu lo1.5 sh18 sp36 pd6 r21/33/10|s16 rt0.8 dark lo1.5 sh18 sp32 pd3;route2|Blend
+P3 1.9|Sports Verbs|CR|s76 rt3.6 warm sh36 sp60 pd40 r90/130/9|s11 rt0.8 bri sh8 sp22 pd0 d55;route2|Blend-
+P3 2.0|Inside-Out|CH|s38 rt2.8 neu sh36 sp48 pd8|p:EnvLR>OutWidth:80,45,0|Decay
+P3 2.1|Outdoor PA|AM|s60 rt0.8 dark sh30 sp60 pd0|dl-14 y930/930/11|DryLvl:Mix
+P3 2.2|Outdoor PA 2|AM|s60 rt1.6 dark sh34 sp66 pd0|dl-10 y780/930/10|Decay+DecayLvl:Decay/DecayLvl
+P3 2.3|Two Autos|CR|s6 rt0.12 warm lo1.5 sh6 sp14 pd0|s4 rt0.07 dark lo1.5 sh4 sp10 pd0;route2|Blend
+P3 2.4|NYC Tunnels|CR|s54 rt4.4 warm sh20 sp44 pd12 d50|s34 rt2.6 bri sh12 sp34 pd6 d40;route2|Blend
+P3 2.5|Indoors/Out|CR|s22 rt1.2 neu sh20 sp36 pd4|s76 rt0.6 dark sh24 sp70 pd60 out10;route2|Blend
+P3 2.6|Echo Beach|CR|s50 rt1.4 warm sh30 sp50 pd60 e420/630/55 r420/630/12 rvb9|s40 rt1.2 warm sh30 sp50 pd80 e315/520/50;route2|EchoDly+ReflDly:Mstr Delays;C1=Blend:Echo
+P3 2.7|Block Party|CH|s56 rt1.3 neu sh34 sp60 pd70 r110/165/11||PreDelay
+P3 2.8|Stadium|RH|s76 rt4.0 warm lo.8 sh44 sp70 pd80 r240/320/9||Decay
+P3 2.9|Dull/Bright|CR|s20 rt0.8 dull sh24 sp36 pd6|s50 rt2.4 vbri sh24 sp50 pd16;route2|Blend
+P3 3.0|Wobble Room|RH|s22 rt1.4 neu sh26 sp44 pd4|dl-1 y60/90/9 lfo1:1.6:0 p:LFO1>OutWidth:5,45,100|DryLvl:Delay Lvl;C1=LFO1:LFO Rate
+P3 3.1|Spatializer|CH|s18 rt1.2 neu sh22 sp42 pd2|dl-2 ow70 beq6 comp:-30:10 exp:-45:4|Width:Out Width;C1=Live:Liveness;C2=Comp:Compress
+P3 3.2|Mic Location|AM|s14 rt0.6 neu sh18 sp36 pd10|dl-3 y14/22/9|DryLvl+PreDelay:Delay Mix
+P3 3.3|Voices?|RH|s12 rt0.4 neu sh50 sp60 pd6 spin40 e47/61/40 r29/43/12||Fbk+DryLvl:More Voices
+P3 3.4|Voices? 2|RH|s12 rt0.4 neu sh50 sp60 pd6 spin40 e53/67/45 r33/49/12|lfo1:0.8:0 p:LFO1>OutWidth:0,45,110|Fbk+DryDly:More Voices;C1=LFO1:Rate
+P3 3.5|Voices? BPM|RH|s12 rt0.4 neu sh50 sp60 pd6 spin40 eb.25/.33/45 r33/49/12|lfo1:0.8:0 p:LFO1>OutWidth:0,45,110|Fbk+DryLvl:More Voices;C1=LFO1:Rate
+P3 3.6|MovingDelays|PL|s20 rt0.6 neu sh30 sp40 pd0 e500/550/50 r500/550/14 rvb9|lfo1:0.7:0 p:LFO1>OutWidth:0,90,180|HighCut
+P3 3.7|Window|PL|s14 rt0.5 dull cut1.5 sh20 sp38 pd2|dl-3 ow30 mix60|HighCut+Width:Window
+P3 3.8|Wall Slap|AM|s20 rt0.5 bri sh10 sp30 pd28|dl-4 y62/62/11|DecayLvl;C1=PreDelay+DryDly+DryLvl:Ambience
+P3 3.9|BombayClub|AM|s20 rt1.0 warm lo1.5 sh22 sp42 pd6|dl-3 y30/44/8|Decay+Width+HighCut:Location;C1=PreDelay+DryDly+DryLvl:Ambience
+P3 4.0|X Variable|CH|s34 rt2.2 neu sh32 sp44 pd20 r40/60/9||Decay;C1=Live+Xover+Shape:Liveness;C2=ReflDly+Size:Reflections
+P3 4.1|Y Variable|RH|s34 rt2.2 neu sh32 sp44 pd20 r40/60/9||Decay;C1=Live+Xover+Shape:Liveness;C2=ReflDly+Refl:Reflections
+P3 4.2|Sound Check|CH|s40 rt2.2 warm sh32 sp52 pd34 r48/70/10||Decay+Size:Venue
+P3 4.3|Sound Stage|AM|s22 rt0.9 neu sh24 sp46 pd8|dl-3 y20/30/8|Decay;C1=PreDelay+DryLvl:Ambience
+P3 4.4|BPM Looper|PL|s24 rt1.0 neu sh26 sp36 pd0 eb1/.5/20 rb1/.5/13 rvb8|sw1:b4:50 p:Sw1>A.Echo.FbkL:14,22,28 p:Sw1>A.Echo.FbkR:14,22,28|SwPW:Response
+P3 4.5|Reverse Taps|CH|s60 rt3.1 neu sh100 sp100 pd0 rb1/2/12|mix100|DecayFull:Decay
+P3 4.6|Air Pressure|CH|s16 rt0.9 neu sh16 sp34 pd0|comp:-30:4 exp:-50:2|CompExp:Compress/Expand;C1=RvbOut:Reverb
+P3 4.7|The Tomb|RH|s16 rt4.8 dark sh12 sp26 pd10 d50 r24/37/12||Decay+PreDelay:Depth;C1=Live-:Darkness;C2=RtHC-:Damp Walls
+P3 4.8|Mythology|RH|s44 rt5.0 neu sh50 sp64 pd120 e330/470/45||Decay;C3=Size+EchoDly-:Size / Delay
+P3 4.9|Mr. Vader|PL|s5 rt0.2 dark sh10 sp16 pd0 e8/11/72 r8/11/14|dl-6 lfo1:32:4 p:LFO1>A.Reflect.MstrLvl:20,60,100 mix80|LFO1+Fbk:Special Effect Type
+P4 0.0|Chamber/Room|CR|s26 rt1.6 neu sh24 sp40 pd8|s13 rt0.7 neu sh20 sp36 pd2;route0|Blend:Chamber/Room
+P4 0.1|Two Chambers|CR|s24 rt1.8 bri sh12 sp32 pd6 d60 r19/29/9|s14 rt0.8 dark sh26 sp40 pd2 d95;route0|Blend-:Wood/Brick
+P4 0.2|Hall/Room|CR|s54 rt2.8 warm sh46 sp66 pd24|s13 rt0.6 neu sh18 sp34 pd2;route0|Blend:Hall/Room
+P4 0.3|Mono Halls|CR|s46 rt2.5 warm sh42 sp60 pd20|s40 rt2.0 neu sh38 sp56 pd16;route0|Blend:Left Hall, Right Hall
+P4 0.4|LgKick/Snare|CR|s28 rt1.0 dark lo1.5 sh12 sp28 pd0|s20 rt1.3 bri sh12 sp30 pd0;route0|Blend:Kick/Snare
+P4 0.5|Keys Room|CR|s14 rt0.6 bri sh16 sp30 pd2|s26 rt1.8 warm lo1.2 sh28 sp44 pd8;route0|Blend:Clavinet/Organ
+P4 0.6|Two Guitars|CR|s11 rt0.5 neu sh18 sp32 pd3|s40 rt2.6 warm sh34 sp50 pd20 e330/440/28;route0|Blend:Gtr1/Gtr2
+P4 0.7|Fusion BD/SN|CR|s16 rt0.5 warm lo1.2 sh10 sp26 pd0|s14 rt0.8 bri sh10 sp28 pd0;route0|Blend:Kick/Snare
+P4 0.8|Dual Drums|CR|s20 rt0.9 neu sh12 sp30 pd0|s15 rt0.7 neu lo1.2 sh12 sp30 pd0;route0|Blend:Chamber/Room
+P4 0.9|SmKick/Snare|CR|s12 rt0.4 dark lo1.5 sh8 sp22 pd0|s10 rt0.6 bri sh8 sp24 pd0;route0|Blend:Kick/Snare
+P4 1.0|Vocal Verbs|CR|s22 rt1.2 bri lo.8 sh18 sp30 pd24|s28 rt2.0 neu sh30 sp48 pd14;route2|Blend:Lead/Backing
+P4 1.1|Studio Rooms|CR|s13 rt0.5 neu sh18 sp32 pd2|s17 rt0.8 warm sh20 sp38 pd3;route2|Blend:StudioA/Studio B
+P4 1.2|Hard Rooms|CR|s22 rt1.0 neu sh24 sp40 pd4 d95|s9 rt0.6 vbri sh10 sp28 pd0 d15;route2|Blend:Smooth/Ragged
+P4 1.3|Random Rooms|CR|s10 rt0.4 neu sh16 sp28 pd2|s50 rt3.0 bri sh30 sp56 pd10;route2 sw1:0.3:25 p:Sw1>B.InLvl:0,9,15|SwRate:Rarely/Very Often
+P4 1.4|Hall/Basemnt|CR|s44 rt2.3 neu sh38 sp56 pd18|s15 rt0.9 dark lo1.5 sh14 sp30 pd2 d50;route2|Blend:Hall/Bsmnt
+P4 1.5|Breath|CR|s76 rt3.2 bri sh60 sp80 pd260|s72 rt2.6 vbri sh56 sp80 pd340;route2|PreDelay
+P4 1.6|Cathedrals|CR|s76 rt7.5 warm sh46 sp72 pd44|s62 rt5.2 hc5 cut10 sh36 sp62 pd30;route2|Blend:Basilica/Cathedral
+P4 1.7|Castle Chmbr|CR|s34 rt2.2 bri sh18 sp42 pd10|s18 rt1.0 neu out0;route2|RtHC:Rt HC
+P4 1.8|Warm Dual|CR|s30 rt2.0 dull hc1.8 cut3 lo1.2 sh26 sp44 pd8|s16 rt1.0 dull hc1.8 cut3 lo1.2 sh20 sp38 pd3;route2|Blend:Chamber/Room
+P4 1.9|Rvb+DryDelay|CR|s30 rt1.6 neu sh24 sp42 pd8|s16 rt0.8 neu out0;route2 yb2/2.5/12|DryLvl:Stereo Delay Level
+P4 2.0|Dlys/HallsBPM|CR|s10 rt0.3 neu pd0 rvb0 eb.75/1/40 rb.75/1/14|s44 rt2.4 warm sh36 sp56 pd18;route0|Blend:Delays/Reverb
+P4 2.1|Split Elvis|CR|s10 rt0.3 neu pd0 rvb0 e135/135/28 r135/135/15|s10 rt0.4 neu sh12 sp26 pd0 rvb8 e88/88/30;route0|Blend:Slap-back echo
+P4 2.2|Room In Room|CR|s52 rt2.4 warm sh32 sp54 pd72|s10 rt0.45 neu sh16 sp28 pd0;route0|Blend-:Big/Small Room
+P4 2.3|Bloom Verbs|CR|s24 rt0.7 neu sh82 sp66 pd0|s68 rt3.4 neu sh88 sp98 pd4;route0|Blend:Short/Long
+P4 2.4|DualEcho BPM|CR|s10 rt0.3 neu rvb0 eb.75/.75/45 rb.75/.75/14|s10 rt0.3 neu rvb0 eb1/.5/55;route0|Blend:Echo 1/Echo 2
+P4 2.5|Chords/Leads|CR|s12 rt0.6 neu sh18 sp32 pd2|s46 rt2.6 neu sh36 sp54 pd18 eb.5/.75/28;route2 ar:60:600 p:AREnv>A.InLvl:15,11,3 p:AREnv>B.InLvl:3,11,15|Blend:Chords, Leads
+P4 2.6|Two Delays|CR|s10 rt0.3 neu rvb0 eb.75/.5/50 rb.75/.5/14|s8 rt0.3 neu rvb0 e14/19/85;route0 lfo2:0.18:0 p:LFO2>B.Echo.MstrDly:60,110,190 p:LFO2>B.Echo.MstrFbk:60,85,100|Blend:Delay 1/Delay 2
+P4 2.7|Gloss & BPM|CR|s10 rt0.3 neu rvb0 eb.5/.75/40 rb.5/.75/14|s48 rt3.4 vbri sh32 sp56 pd18;route0|Live@B:Gloss;C1=Fbk@A:Recirculation
+P4 2.8|BPMVox/Drums|CR|s40 rt2.4 neu sh28 sp46 pd20 eb.75/1/32 rb.75/1/9|s18 rt0.8 neu lo.4 x270 sh12 sp32 pd0;route0|Decay@A:Vocal Decay Time
+P4 2.9|DualDelayBPM|CR|s10 rt0.3 neu rvb0 eb1/1/45 rb1/1/14 cut8|s10 rt0.3 neu rvb0 eb.75/.75/45 cut8;route0|HighCut:Ganged Delay Hi Cut
+P4 3.0|Symphonic|CR|s56 rt3.2 dark sh44 sp66 pd26|s40 rt2.4 dark sh36 sp56 pd14;route2|Decay
+P4 3.1|Bass Mics|CR|s5 rt0.12 warm lo1 sh4 sp10 pd0|s14 rt0.4 dark lo1.2 sh14 sp30 pd9;route2|Blend
+P4 3.2|Dyna Room|CR|s10 rt0.4 neu sh16 sp28 pd1|s46 rt2.6 neu sh26 sp50 pd6;route2 p:EnvLR>B.InLvl:0,3,15|Decay@B:Large Room Decay
+P4 3.3|TwoDrumRooms|CR|s26 rt1.3 bri sh14 sp38 pd14 r21/33/12|s16 rt0.8 neu sh18 sp34 pd0;route2|Blend
+P4 3.4|Full Kit|CR|s20 rt0.9 neu lo1.2 sh12 sp32 pd0|s14 rt0.6 neu out0;route2|Size
+P4 3.5|Perc/Synth|CR|s52 rt4.2 neu sh42 sp60 pd18|s13 rt0.6 bri sh10 sp28 pd0;route0|Blend-
+P4 3.6|Rhodes/Brass|CR|s30 rt1.6 bri sh14 sp36 pd10 r24/38/12|s18 rt1.1 warm sh24 sp42 pd4;route0|Blend-:Rhodes/Brass
+P4 3.7|Organ/Piano|CR|s42 rt2.2 neu sh30 sp50 pd14|s20 rt1.4 warm lo1.5 sh26 sp42 pd4;route0|Blend-:Organ/Piano
+P4 3.8|Brass/String|CR|s26 rt1.4 bri sh18 sp36 pd10|s44 rt2.8 warm sh46 sp60 pd18;route0|Blend-:String/Brass
+P4 3.9|Guitar Verbs|CR|s36 rt2.2 neu sh26 sp44 pd16 e220/330/20|s14 rt0.8 warm sh20 sp36 pd4;route0|Blend:Gtr1/Gtr2
+P4 4.0|Thunder&Ice|CR|s76 rt6.5 dark lo3 x200 sh50 sp76 pd10|s7 rt0.5 vbri lo.4 sh4 sp14 pd0;route2 lfo1:0.4:0|Blend:Effects Blend;C1=Shape:Backwards;C2=Mix:Wet to Dry
+P4 4.1|Ring Verb|CR|s42 rt4.0 vbri sh28 sp50 pd8|s4 rt0.3 vbri sh2 sp4 pd0 d0 e4/6/80;route2 lfo1:55:2 p:LFO1>B.OutLvl:0,13,15|Blend:Verb to Mod
+P4 4.2|Dark & Brite|CR|s14 rt1.0 vbri lo.4 sh14 sp26 pd2|s38 rt2.8 dull lo2 sh28 sp52 pd8 d96;route2|Blend-:Reverb Blend;C1=Live@A:Edge;C2=Shape:Backwards;C3=PreDelay:Pre Delay
+P4 4.3|Dark & Gated|CR|s36 rt2.4 dark sh28 sp48 pd8|s30 rt0.35 neu sh50 sp80 pd0;route2 ar:5:240 p:AREnv>B.OutLvl:0,11,15 p:EnvLR>B.Shape:250,150,40|Blend:Toggle Gate FX;C1=Release:Gate Time;C2=Spread@B:Gate Length
+P4 4.4|Pipe Reverb|CR|s14 rt2.8 warm sh2 sp6 pd0 d15 spin4|s10 rt1.8 neu sh2 sp6 pd0 d10;route2|Size+Decay:PipeSize
+P4 4.5|Weird Places|CR|s6 rt0.3 neu sh8 sp12 pd0 e92/138/62|s5 rt1.4 vbri sh2 sp4 pd0 d10;route2|Blend:Eko Box/Oil Drum
+P4 4.6|Two Rooms|CR|s9 rt0.4 vbri lo.4 sh10 sp22 pd0|s22 rt1.4 dark sh22 sp40 pd4;route2|Blend:Little Thin/Dark Rm
+P4 4.7|TapDly&Hall|CR|s10 rt0.3 neu rvb0 eb1/1/42 rb1/1/14|s46 rt2.6 warm sh36 sp58 pd18;route0|Blend:Tap Delay/Hall;C1=Fbk@A:Delay Feedback
+P4 4.8|E-NoseDelays|CR|s8 rt0.3 neu rvb0 e9/13/90 r9/13/14|s10 rt0.4 neu rvb4 e420/610/60;route2 lfo1:2.4:6 lfo2:0.35:0 p:LFO1>A.Echo.MstrDly:50,100,190 p:LFO2>B.Echo.MstrDly:85,100,118|Blend:Nose 1/Nose 2
+P4 4.9|Gen. Split|CR|s26 rt1.5 neu sh24 sp40 pd8|s14 rt0.7 neu sh20 sp36 pd2;route2|-

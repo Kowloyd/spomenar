@@ -1,0 +1,200 @@
+X0 0.0|Lunar Blue|CI|s36 rt2.4 bri sh26 sp46 pd12 e180/270/0|dur520 sl9 dark sh55 d80 pd10|Blend:Lunar Cycle;C1=FbkUp@A:Full Moon Fury
+X0 0.1|Air 1/Air 2|RR|s9 rt0.45 bri sh18 sp30 pd0|s9 rt0.45 dull lo1.5 sh18 sp30 pd0|Blend
+X0 0.2|Ambi 1/Air 3|RR|s8 rt0.06 vbri sh24 sp40 pd0|s8 rt0.4 dull sh20 sp32 pd0|Blend
+X0 0.3|Big/Bigger|CC|s54 rt2.8 bri sh36 sp60 pd20 r60/85/10|s74 rt4.2 bri sh46 sp74 pd34 r120/170/10|Blend
+X0 0.4|Big Rooms|RR|s48 rt3.2 neu sh26 sp46 pd10|s56 rt3.8 warm sh48 sp66 pd44|Blend
+X0 0.5|HallA /HallB|RR|s48 rt2.8 neu sh36 sp54 pd18|s58 rt3.4 warm sh42 sp62 pd24|Blend
+X0 0.6|Living Dead|CC|s12 rt1.0 bri sh8 sp24 pd0 d55 r9/14/11|s11 rt0.2 dull sh18 sp30 pd0|Blend
+X0 0.7|Wave/NuHall|IR|dur760 sl4 warm sh50 d90 pd4|s50 rt2.6 bri sh32 sp54 pd16|Blend
+X0 0.8|Dual Chambrs|CC|s24 rt1.6 bri sh20 sp38 pd6|s24 rt1.6 warm sh24 sp40 pd6|Blend
+X0 0.9|Crusher|RR|s16 rt0.9 bri sh10 sp26 pd0|s12 rt0.5 neu sh20 sp34 pd0|ar:3:160 p:AREnv>A.OutLvl:15,9,2|Out@A:Bark
+X0 1.0|Studio A + B|RR|s11 rt0.4 neu sh14 sp26 pd1|s17 rt0.9 neu sh30 sp42 pd3|Blend
+X0 1.1|Two Rooms|RR|s18 rt0.9 neu sh20 sp36 pd3|s24 rt1.3 neu sh28 sp44 pd5|Blend
+X0 1.2|Reversals|II|dur480 sl11 neu sh50 d85 pd0|dur760 sl12 warm sh60 d90 pd0|mix100|Blend;C1=Pre:Delay Time
+X0 1.3|Thiss/Flubb|CC|s18 rt0.9 vbri lo.4 sh14 sp30 pd4|s18 rt0.9 dull lo2 sh18 sp34 pd4|Blend
+X0 1.4|Sax Gates|II|dur260 sl-1 bri sh45 d80 pd8|dur520 sl-3 neu sh50 d90 pd8|Blend
+X0 1.5|Fat Guitars|CI|s16 rt0.9 bri sh16 sp32 pd4|dur240 sl0 neu sh50 d85 pd0|Blend;C1=LowRt+LowSlope:Woof
+X0 1.6|Vintage FX|CC|s30 rt1.8 dark sh24 sp40 pd20 e180/360/38 r180/360/12|s6 rt2.0 neu sh4 sp6 pd4 d15 spin6|Blend;C1=Live@B:Spring Brightness
+X0 1.7|TremoloVerb|CC|s36 rt2.4 bri sh26 sp46 pd10|s36 rt2.4 dark sh26 sp46 pd10|lfo1:4:0 p:LFO1>A.OutLvl:15,12,1 p:LFO1>B.OutLvl:1,12,15|LFO1:Tremolo Speed
+X0 1.8|Guitar Weeps|CC|s50 rt4.6 warm sh38 sp60 pd26 eb1/1.5/45|s60 rt5.4 neu sh44 sp66 pd30 eb.75/1/40|Fbk:Feedback
+X0 1.9|Amp>Add Room|I>R|dur40 sl-2 neu sh40 d40 pd0|s14 rt0.6 neu sh18 sp32 pd2|Blend
+X0 2.0|Far/CloseMic|CC|s18 rt0.8 warm sh46 sp60 pd18|s7 rt0.25 neu sh6 sp16 pd0|Blend
+X0 2.1|Vox Doublers|CC|s8 rt0.3 vbri sh10 sp20 pd0 r17/26/13|s9 rt0.35 dark sh12 sp22 pd0 r22/31/13|Blend
+X0 2.2|Real Vocals|CC|s20 rt1.0 neu sh20 sp36 pd8|s11 rt0.5 neu sh18 sp30 pd4|Blend;C1=Live@A:Room A Brightness
+X0 2.3|ErsatzPlates|CC|s15 rt1.5 bri lo.8 sh8 sp14 pd10 d95|s18 rt1.7 dark sh10 sp16 pd8 d92|Blend
+X0 2.4|Endless Vox|RR|s26 rt1.5 bri sh22 sp38 pd16|s32 rt2.2 neu sh28 sp44 pd20 eb.5/.75/35|p:Foot1>B.Infinite:0,0,1|Blend;C1=Fbk@B:Feedback
+X0 2.5|Tapps/Mic|CC|s42 rt0.7 bri sh90 sp90 pd90 r110/165/10|s6 rt0.15 neu sh6 sp14 pd0|Blend
+X0 2.6|Mic>Add Room|R>C|s4 rt0.06 neu sh4 sp8 pd0 d40|s16 rt0.7 neu sh20 sp34 pd2|Blend
+X0 2.7|Studio>Walls|I>C|dur110 sl-3 warm sh40 d95 pd0|s18 rt0.8 vbri sh12 sp32 pd2|Blend;C1=Live:Master Brightness
+X0 2.8|Airclip>Room|I>R|dur50 sl-3 bri sh40 d60 pd0|s20 rt0.9 neu sh20 sp36 pd3|Blend
+X0 2.9|Plate>DifEko|R>C|s24 rt2.0 bri sh10 sp18 pd6 d95|s20 rt0.6 neu sh30 sp40 pd0 e160/240/50 r160/240/11|Blend:DifEko;C1=EchoDly@B:Delay Time
+X0 3.0|Drum Gates|II|dur190 sl0 bri sh50 d80 pd0|dur300 sl1 warm sh50 d90 pd0|Blend
+X0 3.1|Nonlin A+B|II|dur620 sl-1 bri sh50 d85 pd0|dur300 sl7 dark sh55 d85 pd0|Blend
+X0 3.2|Kick+Snare|II|dur200 sl-2 dark ls1 sh50 d85 pd0|dur300 sl-1 bri sh50 d85 pd0|Blend
+X0 3.3|Kick+Snare2|CI|s16 rt0.7 dark lo1.5 sh10 sp24 pd0|dur230 sl0 bri sh50 d85 pd0|Blend;C1=Live@A:Kick Air;C2=Live@B:Snare Hype
+X0 3.4|Buckslam Oil|CC|s18 rt0.9 bri lo1.2 sh8 sp28 pd0|s6 rt1.2 neu lo1.5 sh4 sp6 pd0 d15|Blend
+X0 3.5|Atom Jumper|II|dur420 sl-6 vbri sh30 d25 pd0 r80/160/11|dur900 sl8 neu sh80 d60 pd0|Blend
+X0 3.6|70Kick+Snare|CC|s18 rt0.8 warm lo1.5 sh8 sp24 pd0|s22 rt1.2 bri sh10 sp28 pd0|Blend
+X0 3.7|Ballad Drums|CC|s40 rt2.2 bri sh18 sp44 pd8|s72 rt3.6 dark lo1.5 sh28 sp60 pd14|Blend
+X0 3.8|HiphopDrumz|RR|s14 rt0.6 bri sh10 sp26 pd0 eb.5/.75/50|s26 rt1.4 dark lo1.5 sh16 sp36 pd0 eb.25/.5/45|Infinite:Infinite Hold
+X0 3.9|NuGate+Room|IR|dur260 sl-1 bri sh50 d88 pd0|s9 rt0.35 neu sh14 sp26 pd0|Blend;C1=Live@B:Room Brightness
+X0 4.0|Rise n'Verbs|CC|s60 rt2.0 bri sh96 sp94 pd0|s70 rt3.0 neu sh90 sp98 pd10|Blend;C1=Shape@A:Rise A Depth;C2=Shape@B:Rise B Depth
+X0 4.1|Brick n 'Wood|CC|s20 rt1.1 bri sh10 sp32 pd3 r15/23/10|s20 rt0.9 warm sh20 sp38 pd3|Blend;C1=Live@A:Brick Liveness;C2=Size+Live@B:Wood Room Type
+X0 4.2|Grit Verbs|RR|s54 rt1.2 neu sh70 sp80 pd0 rate5 rng31|s60 rt3.6 neu sh80 sp90 pd0 rate5 rng31|Blend;C1=Shape:Rise Depth
+X0 4.3|Zippers A/B|II|dur1000 sl12 dark sh100 d60 pd0|dur700 sl-10 vbri ls-16 sh40 d30 pd0|Blend;C1=Slope@A:Rise Depth;C2=Slope@B:Decay Depth
+X0 4.4|Stereoizers|II|dur30 sl-2 neu sh40 d50 pd0|dur60 sl-4 neu sh40 d60 pd2|Blend;C1=Live:Master Brightness
+X0 4.5|EchoVerb|CC|s34 rt2.0 neu sh28 sp44 pd10 eb.5/.5/45 rb.5/.5/12|s34 rt2.0 neu sh28 sp44 pd10 eb.75/.5/45 rb.75/.5/12|Blend:Delay Patterns;C1=EchoDly+ReflDly:Delay Speed;C2=Fbk:Delay Regen;C3=Decay:Rev Intensity;C4=RvbOut:Reverb Lvl
+X0 4.6|Flipped Tape|II|dur400 sl13 neu sh50 d80 pd0|dur800 sl13 warm sh55 d85 pd0|mix100|Blend;C1=Duration@A:Inverse Time A;C2=Duration@B:Inverse Time B
+X0 4.7|Direct GTR|I>C|dur26 sl-4 neu sh40 d30 pd0 r5/8/12|s8 rt0.3 neu sh10 sp20 pd0|Pre@A+Refl@A:Mic Proximity;C1=Live:Liveness;C2=Out@B:Ambience Level
+X0 4.8|Clipp/Bsmnt|IR|dur120 sl0 bri sh50 d70 pd0|s22 rt1.3 dark lo2 sh10 sp26 pd4 d45|Blend;C1=Live@A:Clipp Room Liveness;C2=Live@B:Basement Liveness
+X0 4.9|TrembleRobot|CC|s44 rt4.0 neu sh30 sp52 pd8|s8 rt1.2 neu sh4 sp10 pd0 e11/16/88 r11/16/13|lfo1:6:0 p:LFO1>A.OutLvl:2,11,15 sw1:1.6:40:1 p:Sw1>B.HighCut:2,8,15|LFO1:Mottle;C1=LFO1Depth:Axiom;C2=SwRate:Torque;C3=HighCut@B:Overhang
+X1 0.0|Sprites A/B|CC|s16 rt0.8 vbri lo.6 sh14 sp30 pd2 e70/105/25|s30 rt2.2 vbri lo.6 sh20 sp42 pd6 e90/135/25|Blend
+X1 0.1|Brass+Room|CC|s24 rt1.2 bri sh16 sp36 pd8|s16 rt0.8 neu sh20 sp36 pd3|Blend
+X1 0.2|Horns+String|CC|s22 rt1.0 bri sh10 sp30 pd4|s46 rt3.0 warm sh60 sp66 pd18 r60/85/9|Blend
+X1 0.3|Elecoustic|CC|s26 rt1.5 warm sh24 sp40 pd10|s15 rt0.8 warm sh18 sp32 pd4|Blend
+X1 0.4|Hall/Chamber|CC|s52 rt3.0 neu sh40 sp62 pd22|s22 rt0.9 neu sh20 sp38 pd5|Blend
+X1 0.5|Wind+Brass|RR|s22 rt1.3 bri sh22 sp38 pd5|s22 rt1.1 vbri sh16 sp34 pd4|Blend
+X1 0.6|Place>Roomed|I>R|dur120 sl2 neu sh50 d80 pd0|s20 rt1.0 bri sh18 sp36 pd4|Blend;C1=Live@A:Place Brightness
+X1 0.7|Dream Hornz|C>R|s56 rt3.0 neu sh40 sp64 pd20 e380/570/45|s60 rt3.2 neu sh40 sp64 pd20 e450/600/15|FbkX:Fbks
+X1 0.8|Dream Hornz2|C>R|s56 rt3.0 neu sh40 sp64 pd20 e380/570/40|s60 rt3.2 neu sh40 sp64 pd20 e450/600/35|Fbk+RtHC:Brightness
+X1 0.9|Small Halls|CC|s24 rt1.4 bri sh26 sp40 pd8|s24 rt1.5 warm sh32 sp44 pd10|Blend
+X1 1.0|Griln/Flitt|CI|s36 rt2.4 vbri sh20 sp42 pd4 spin46|dur150 sl-3 vbri sh45 d60 pd0|lfo1:5.5:0 p:LFO1>A.OutLvl:9,12,15|Blend
+X1 1.1|Pico Gates|II|dur80 sl0 bri sh50 d70 pd0|dur110 sl8 bri sh50 d70 pd0|Blend
+X1 1.2|HiPass/Club|CC|s30 rt0.8 vbri lo.2 x1500 sh90 sp94 pd0|s22 rt1.1 warm lo1.2 sh20 sp38 pd4|Blend
+X1 1.3|Rock Guitars|CC|s44 rt2.6 neu sh60 sp68 pd16 e210/315/42 r210/315/10|s14 rt0.7 bri sh8 sp26 pd0|Blend
+X1 1.4|Spritz>Verb|C>R|s46 rt0.292 bri sh40 sp70 pd0 e95/145/48 r95/145/12|s22 rt3.0 neu sh24 sp40 pd6 d95|Blend:Amt of Verb
+X1 1.5|Brite>Hallit|R>C|s16 rt0.7 vbri lo.4 sh10 sp28 pd0|s66 rt4.0 neu sh38 sp64 pd36 d95|Blend
+X1 1.6|Echo>Room|C>R|s5 rt0.1 neu sh8 sp12 pd0 eb.5/.75/55 rb.5/.75/12|s70 rt3.4 neu sh36 sp64 pd12 d95|Blend:Echo Attitude
+X1 1.7|Gate>Hall|I>C|dur140 sl6 bri sh50 d80 pd0|s52 rt2.6 bri sh30 sp54 pd14|Blend
+X1 1.8|Gater>Silkey|I>C|dur620 sl2 neu sh50 d98 pd0|s50 rt2.4 neu sh34 sp54 pd14|Blend
+X1 1.9|Slap>Bleed|I>R|dur60 sl-4 ls-16 bri sh40 d30 pd0 r90/90/12|s10 rt0.6 bri sh12 sp26 pd0|Blend
+X1 2.0|Vocals|CC|s16 rt1.3 vbri lo.6 sh8 sp16 pd10 d95|s22 rt1.0 neu sh20 sp36 pd8|Blend+Contour:Contour
+X1 2.1|Sax+Vox Hall|CC|s30 rt1.8 bri sh24 sp42 pd12 e240/360/32 r240/360/9|s26 rt1.4 neu lo.8 sh24 sp38 pd18|Blend
+X1 2.2|LiveVoxPlate|CC|s15 rt1.4 bri lo.6 sh8 sp14 pd8 d95|s17 rt1.5 dark lo.8 sh10 sp16 pd8 d95|Blend
+X1 2.3|Air>Club|I>C|dur70 sl-2 neu sh45 d95 pd0|s22 rt1.1 bri sh18 sp38 pd4|Blend
+X1 2.4|Gated>Hiss|I>R|dur340 ls8 ms1 neu sh50 d80 pd0|s40 rt3.4 hcF cutF lo.6 sh26 sp48 pd6 d95|Blend
+X1 2.5|ArchAngels|CC|s42 rt2.8 vbri sh36 sp56 pd18 eb.5/.75/38|s48 rt3.2 bri sh40 sp60 pd22 eb.75/1/38|ar:8:420 p:AREnv>B.InLvl:0,8,14|In@B:Accent Level;C1=Fbk:Feedback;C2=Live:Liveness
+X1 2.6|Lead+BackVox|CC|s18 rt0.9 bri lo.8 sh16 sp32 pd18|s34 rt2.4 neu sh34 sp52 pd12|Blend
+X1 2.7|Small>Hall|C>R|s18 rt1.0 dark sh20 sp34 pd6|s56 rt2.8 dark sh40 sp62 pd18 d98|Blend;C1=Live@A:Small Brightness;C2=Live@B:Large Brightness
+X1 2.8|Nonlin>Open|I>R|dur360 sl5 neu sh95 d96 pd0|s70 rt3.2 neu sh34 sp64 pd14 d96|Blend
+X1 2.9|SmlGate>Chmb|I>C|dur130 sl0 neu sh50 d80 pd0|s34 rt1.9 neu sh24 sp44 pd6|Blend
+X1 3.0|Nonlin Plus|IR|dur250 sl2 vbri sh50 d45 pd0|s20 rt0.9 neu sh18 sp36 pd0 out11|HighCut+RtHC:Tone (1-5)
+X1 3.1|PercussHalls|CC|s19 rt0.9 bri sh8 sp28 pd2 d65 r20/31/10|s46 rt2.0 neu sh28 sp50 pd10|Blend
+X1 3.2|Drums+Vox|CC|s18 rt0.9 neu lo1.2 sh10 sp30 pd0|s26 rt1.5 neu lo.8 sh24 sp40 pd16 e200/300/24|Blend
+X1 3.3|Gate Weight|II|dur460 sl-1 warm ls2 sh50 d90 pd0|dur130 sl0 bri sh50 d75 pd0 r70/110/11|Blend
+X1 3.4|Kick+Sn Invrs|II|dur220 sl4 dark sh50 d85 pd0|dur260 sl5 bri sh50 d85 pd0|Blend
+X1 3.5|Drums/2Kill|CI|s28 rt1.2 neu sh18 sp40 pd0 d98 rb.5/.01/12|dur320 sl0 neu sh50 d95 pd0|Duration@B
+X1 3.6|Live DRUMrms|CC|s20 rt0.9 neu sh12 sp34 pd0 d92 rb.125/.25/9|s22 rt1.1 neu sh14 sp36 pd2 d92 rb.25/.125/9|Blend
+X1 3.7|JumpinDrumZ|CC|s18 rt0.8 bri sh10 sp30 pd0 eb.25/.5/40 rb.25/.5/11|s20 rt0.9 neu sh12 sp32 pd0 eb.5/.25/40 rb.5/.25/11|Fbk:Feedback
+X1 3.8|Nonlin>Garaj|I>C|dur240 sl2 neu sh50 d95 pd0|s26 rt1.5 vbri sh12 sp38 pd2 d60|Blend
+X1 3.9|Room>Woosh|C>R|s9 rt0.35 neu sh10 sp22 pd0|s22 rt1.3 vbri lo.4 sh46 sp60 pd4|Blend:Woosh
+X1 4.0|Angels Sing|RR|s42 rt2.9 vbri sh34 sp54 pd18 eb.5/.75/36|s46 rt3.2 vbri sh38 sp58 pd22 eb.75/1/36|ar:8:420 p:AREnv>B.InLvl:0,8,14|In@B:Accent Level;C1=Fbk:Delay Regen;C2=Live:Liveness
+X1 4.1|StompVox FX|CC|s26 rt1.2 neu sh22 sp38 pd12|s26 rt1.2 neu sh22 sp38 pd12 eb.5/.75/0 rb.5/.75/0|p:Foot1>A.MidRt:0,20,40 p:Foot1>B.MidRt:0,20,40 p:Foot2>B.Echo.FbkL:15,21,27 p:Foot2>B.Echo.FbkR:15,21,27 p:Foot2>B.Reflect.LvlL:0,10,13 p:Foot2>B.Reflect.LvlR:0,10,13|Decay:Decay Power;C1=EchoFbk@B:Regen Cycles
+X1 4.2|Flitz>Echo|I>C|dur960 sl9 vbri sh55 d70 pd0|s72 rt3.6 neu sh34 sp64 pd20 e480/720/50 r480/720/9|Blend:Amount of Echo;C1=Slope@A:Flitz Depth
+X1 4.3|Horn Section|CC|s22 rt1.0 neu sh20 sp36 pd6|s44 rt2.8 bri sh28 sp50 pd18|Blend;C1=Live@A:Section Brightness;C2=Live@B:Solo Brightness
+X1 4.4|Soliloquy|C>R|s34 rt4.6 neu sh30 sp50 pd16|s44 rt5.4 warm sh38 sp58 pd22|p:EnvLR>A.MidRt:46,24,8 p:EnvLR>B.MidRt:48,26,8|LowRt:Bass Multiply;C1=Live:Liveness
+X1 4.5|Room>Chamber|R>C|s22 rt1.0 neu sh20 sp36 pd3 d95|s54 rt2.8 bri sh30 sp54 pd14|Blend:Amount of Chamber;C1=Live@A:Room Liveness
+X1 4.6|Hang>BigCan|I>R|dur900 sl1 neu sh92 d92 pd0|s50 rt3.0 neu sh14 sp30 pd4 d95|Blend;C1=Slope@A:Hang Depth
+X1 4.7|Chmbr+Plate|CC|s40 rt2.0 neu sh26 sp48 pd10 d92|s26 rt2.2 vbri sh8 sp16 pd4 d98|Blend;C1=Live@A:Chamber Liveness
+X1 4.8|2 Big Halls|CC|s52 rt2.6 neu sh36 sp58 pd18|s74 rt4.0 dark sh44 sp70 pd30|Blend;C1=Live@A:A Liveness;C2=Live@B:B Liveness
+X1 4.9|2 FakePlates|CC|s16 rt1.7 vbri lo.6 sh8 sp14 pd2 d98|s24 rt2.2 warm lo1.5 sh10 sp18 pd2 d98|Blend;C1=Live@A:Plate A Brightness;C2=Live@B:Plate B Brightness
+X2 0.0|Booth 1/2|RR|s5 rt0.12 dull sh8 sp16 pd6|s6 rt0.18 bri sh8 sp18 pd0|Blend
+X2 0.1|Bathroom M/W|CC|s8 rt0.9 vbri lo.4 sh6 sp16 pd0 d50|s12 rt1.2 vbri lo.4 sh8 sp22 pd0 d50|Blend
+X2 0.2|Bedroom/Gate|CI|s7 rt0.2 dull hc2 cut5 sh14 sp24 pd0|dur220 sl0 neu sh50 d85 pd0|Blend
+X2 0.3|Bath/Gate|CI|s8 rt0.8 vbri lo.4 sh6 sp16 pd0 d50 r6/9/11|dur200 sl0 vbri ls-6 sh45 d55 pd0|Blend
+X2 0.4|Car/Reverse|CI|s4 rt0.07 dark lo1.5 sh4 sp10 pd0|dur620 sl12 neu sh50 d85 pd0|Blend
+X2 0.5|Oil Drums|RR|s4 rt0.9 vbri lo.4 sh2 sp4 pd0 d10|s8 rt1.8 vbri lo.6 sh2 sp6 pd0 d10|Blend
+X2 0.6|Two Coffins|RR|s4 rt0.06 dark sh2 sp6 pd0 d30|s4 rt0.25 vbri sh2 sp4 pd0 d15|Blend
+X2 0.7|Small Rooms|RR|s6 rt0.3 bri sh6 sp16 pd0|s10 rt0.4 warm sh14 sp28 pd0|Blend;C1=Live@A:Room A Brightness;C2=Live@B:Room B Brightness
+X2 0.8|Close/Closet|RR|s6 rt0.12 neu sh8 sp18 pd0|s4 rt0.07 dark sh6 sp12 pd0|Blend
+X2 0.9|Coffin>Heavn|C>R|s4 rt0.07 dark lo.2 sh4 sp6 pd0 d30|s74 rt6.0 bri sh46 sp74 pd30 d95|Blend
+X2 1.0|Garage A+B|RR|s12 rt0.8 neu sh8 sp26 pd0 d60|s20 rt1.4 neu sh12 sp34 pd2 d60|Blend
+X2 1.1|Locker/Booth|CC|s11 rt0.9 bri sh8 sp24 pd0 d55 r10/15/11|s5 rt0.1 warm sh4 sp12 pd0|Blend
+X2 1.2|Garage/Booth|CI|s30 rt2.0 neu sh14 sp40 pd4 d60|dur40 sl-6 warm sh40 d40 pd0|Blend
+X2 1.3|Class/LoGate|CI|s13 rt0.5 neu sh16 sp32 pd2|dur380 ls4 ms-6 dark sh50 d85 pd24|Blend
+X2 1.4|Studio/Gate|CI|s12 rt0.35 neu sh16 sp28 pd1|dur250 sl0 neu sh50 d88 pd0|Blend
+X2 1.5|Farm Rooms|RR|s20 rt1.0 warm sh18 sp36 pd2|s8 rt0.3 warm sh14 sp26 pd0|Blend
+X2 1.6|Barns|CC|s26 rt0.9 dark sh20 sp42 pd4|s26 rt1.5 vbri lo.6 sh8 sp34 pd4 d40|Blend
+X2 1.7|Medium Rooms|RR|s18 rt0.9 neu sh18 sp34 pd2|s18 rt0.9 vbri sh30 sp46 pd0 d10 rate5 rng31|Blend
+X2 1.8|Room>Smooth|R>C|s9 rt0.292 bri sh10 sp22 pd0|s64 rt2.8 warm sh38 sp62 pd12 d98|Blend:Smoothness
+X2 1.9|Store>Wrhrse|C>R|s18 rt0.8 bri sh16 sp34 pd2|s62 rt2.6 neu sh78 sp84 pd10 d95|Blend
+X2 2.0|Club/Rehurse|RR|s36 rt1.6 bri sh20 sp44 pd8|s36 rt1.5 warm sh26 sp48 pd8|Blend
+X2 2.1|Hangar/Wave|CI|s74 rt5.0 neu sh40 sp66 pd34|dur880 sl5 warm sh60 d95 pd0|Blend
+X2 2.2|TajMahal/Gat|CI|s76 rt10 warm sh44 sp70 pd40|dur160 sl0 neu sh50 d70 pd0|Blend
+X2 2.3|Gym/DublGate|CI|s48 rt3.0 bri sh20 sp48 pd14 d70|dur460 sl10 neu sh50 d85 pd0 r240/480/11|Blend
+X2 2.4|5:15 Hall|CC|s50 rt2.4 neu sh30 sp54 pd24 e310/420/25 r120/170/9|s11 rt0.4 warm sh16 sp28 pd2|Blend
+X2 2.5|Wembley|C>R|s76 rt3.6 warm sh36 sp66 pd70 r180/260/11|s76 rt5.0 warm sh48 sp76 pd110|Blend+PreDelay:Proximity
+X2 2.6|Bloom>Gym|R>C|s24 rt1.4 neu sh84 sp80 pd0 d95|s48 rt3.2 bri sh20 sp48 pd14 d75|Blend
+X2 2.7|Box>Hall|C>R|s4 rt0.2 neu lo1.5 sh2 sp6 pd0 d35|s54 rt2.8 bri sh34 sp58 pd18|Blend
+X2 2.8|Small & Huge|CC|s7 rt0.2 neu sh10 sp20 pd0|s76 rt7.0 neu sh44 sp72 pd34|Blend
+X2 2.9|Skydome|RR|s76 rt4.6 bri sh40 sp70 pd60|s70 rt4.0 neu sh44 sp72 pd80|Live
+X2 3.0|Igloo|CC|s8 rt0.2 neu sh8 sp18 pd0|s56 rt5.0 dark sh28 sp56 pd12|Blend
+X2 3.1|Scrap Yard|CC|s5 rt1.0 vbri lo.4 sh2 sp4 pd0 d5 r13/19/12|s8 rt1.6 bri sh4 sp8 pd0 d10 r27/38/11|Blend
+X2 3.2|Rolly+Arena|CC|s24 rt1.3 neu sh20 sp38 pd6|s76 rt5.5 warm sh38 sp66 pd50|Blend
+X2 3.3|Stair>Canyon|C>R|s44 rt2.4 bri sh18 sp48 pd8|s76 rt9 warm sh52 sp80 pd120|Blend
+X2 3.4|Close>Far|R>C|s13 rt0.5 neu sh10 sp24 pd0|s16 rt0.7 warm sh46 sp60 pd16|Blend:Distance
+X2 3.5|Bricks>Wash|R>C|s22 rt1.0 bri sh12 sp34 pd2 d92|s64 rt4.0 neu sh50 sp70 pd420 d95|Blend:Wash
+X2 3.6|Tin Castle|R>C|s44 rt2.0 warm sh22 sp48 pd12|s46 rt3.2 vbri sh6 sp24 pd10 d20|Blend+Live:Wall Vibrancy
+X2 3.7|Cemetery|CC|s30 rt0.5 neu sh20 sp50 pd12 r85/130/12|s12 rt2.4 dark sh10 sp22 pd4 d50|Blend
+X2 3.8|Log Cabin|R>C|s16 rt0.35 warm sh14 sp32 pd2|s16 rt0.8 neu sh12 sp32 pd2 r16/24/12|Blend:Reflections
+X2 3.9|Brick+Glass|CC|s14 rt0.8 neu lo1.2 sh8 sp26 pd0|s16 rt1.4 vbri lo.4 sh6 sp26 pd0 d50|Blend
+X2 4.0|Up & Down|I>C|dur700 sl12 vbri sh55 d85 pd0|s70 rt4.0 dark sh20 sp50 pd0|Duration@A:Speed (1-5);C1=Slope@A:Inverse Height
+X2 4.1|Silos|CC|s18 rt4.2 dark sh6 sp18 pd4 d40 spin6|s10 rt1.4 vbri sh2 sp8 pd0 d15 r21/33/12|Blend;C1=Size@A:Silo 1 Capacity;C2=Size@B:Silo 2 Capacity
+X2 4.2|Rivets>Tank|I>R|dur800 sl10 neu sh95 d95 pd0 r250/500/13|s24 rt8 neu sh6 sp16 pd0 d95|Blend
+X2 4.3|Phazer>Hall|I>C|dur840 sl0 neu sh50 d40 pd0 r120/240/11|s60 rt5.0 neu sh40 sp64 pd18 d100 r180/260/9|Blend;C1=Size+Live@B:Hall Type
+X2 4.4|Wind+Thunder|CC|s62 rt4.6 bri lo.4 sh66 sp80 pd10 spin40|s76 rt9 dull lo3 sh40 sp74 pd30|Blend
+X2 4.5|Pitfall!|C>R|s60 rt7 warm sh30 sp60 pd20 e260/390/45|s72 rt9 dark sh46 sp74 pd40|p:EnvLR>A.MidRt:52,30,8 p:EnvLR>B.MidRt:56,34,8|Decay:Pit Depth;C1=Fbk:Delay Feedback
+X2 4.6|TemporalRift|I>R|dur960 sl14 neu sh80 d70 pd0|s66 rt6 dark sh70 sp90 pd200 rate4 rng31 e330/500/55|lfo1:0.3:6 p:LFO1>B.Echo.MstrDly:85,100,120|Blend:X Factor;C1=Slope@A:Rift Depth
+X2 4.7|Ricochets|C>R|s40 rt1.4 bri sh10 sp50 pd0 e95/140/62 r95/140/12 route0|s60 rt2.4 neu sh20 sp60 pd40 e220/330/55|Blend;C1=EchoFbk@A:Ricochet 1 Length;C2=EchoFbk@B:Ricochet 2 Length
+X2 4.8|NaturaSpace|CC|s16 rt0.7 neu sh18 sp34 pd2|s24 rt1.2 neu sh22 sp42 pd5|Blend;C1=Size@A:Room A Size;C2=Live@B:Room B Liveness
+X2 4.9|Reverse>Echo|C>R|s26 rt0.6 neu sh98 sp96 pd0|s66 rt2.6 neu sh34 sp60 pd700 e480/480/42|Blend:Echo;C1=Fbk@B:Echo Feedback
+X3 0.0|Submersible|MX|s5 rt0.7 neu sh2 sp8 pd0 d25|s7 rt1.0 neu sh4 sp12 pd6 d30|Fade
+X3 0.1|Tap Chamber|MX|s11 rt0.5 neu sh10 sp26 pd0|s14 rt0.7 neu sh14 sp32 pd4|lfo1:b2:5 p:LFO1>A.RtHC:10,28,46 p:LFO1>B.RtHC:46,28,10|Fade
+X3 0.2|Tempo Verb|MX|s28 rt1.8 neu sh22 sp42 pd6|s32 rt2.0 neu sh26 sp46 pd14|p:Tempo>A.MidRt:46,22,6 p:Tempo>B.MidRt:48,24,6|Live
+X3 0.3|SnareChamber|MX|s22 rt1.2 bri sh10 sp28 pd0|s26 rt1.4 neu sh14 sp34 pd10|Live
+X3 0.4|Tiled Surrnd|MX|s12 rt1.1 vbri lo.4 sh6 sp22 pd0 d55|s14 rt1.3 vbri lo.4 sh10 sp26 pd6|Decay
+X3 0.5|SurrndChambr|MX|s26 rt1.6 neu sh20 sp40 pd6|s28 rt1.7 neu sh24 sp42 pd16|Fade
+X3 0.6|Surrnd Room|MX|s11 rt0.45 neu sh14 sp28 pd1|s13 rt0.55 neu sh18 sp32 pd8|Fade
+X3 0.7|Surrnd Booth|MX|s5 rt0.12 neu sh4 sp12 pd0|s6 rt0.16 neu sh8 sp16 pd6|Fade
+X3 0.8|Dark Room|MX|s14 rt0.7 dark sh16 sp32 pd2|s16 rt0.8 dark sh20 sp36 pd10|Decay
+X3 0.9|Phone Booth|MX|s4 rt0.18 bri lo.4 sh2 sp8 pd0 d30 r4/6/11|s4 rt0.2 bri lo.4 sh4 sp8 pd5 d30|Fade
+X3 1.0|Classical|MX|s32 rt2.0 neu sh28 sp46 pd12 d92 r0/85/12|s38 rt2.4 warm sh34 sp52 pd24|ReflDly+Fade:Reflections
+X3 1.1|Surround Vox|MX|s48 rt2.4 neu lo.8 sh30 sp54 pd22 d95|s54 rt2.8 neu lo.8 sh36 sp60 pd36 d95|Fade
+X3 1.2|LincolnTunnl|MX|s56 rt5.5 warm sh16 sp44 pd14 d50|s64 rt6.5 warm sh24 sp54 pd44 d60|Fade+Decay:Location
+X3 1.3|Empty Stage|MX|s14 rt0.8 bri sh10 sp28 pd0 r28/43/13|s18 rt1.0 bri sh16 sp34 pd14|Live
+X3 1.4|Vox Chamber|MX|s22 rt0.8 neu sh18 sp34 pd12 e210/320/42 r210/320/10|s26 rt1.0 neu sh22 sp38 pd22|Decay:Liveness
+X3 1.5|Surrnd Club|MX|s52 rt3.0 neu lo1.2 sh70 sp70 pd8 d95|s54 rt3.1 neu lo1.2 sh70 sp72 pd18 d95|Fade
+X3 1.6|Surrnd Space|MX|s64 rt4.0 neu sh38 sp64 pd24 d95|s76 rt5.5 neu sh46 sp74 pd44 d98|Fade
+X3 1.7|Lecture Hall|MX|s42 rt1.8 bri sh18 sp46 pd10 d55|s46 rt2.0 bri sh22 sp50 pd24 d55|Diff+Live-:Attendance
+X3 1.8|Bayside Expo|MX|s76 rt4.8 neu sh36 sp68 pd40|s76 rt5.6 warm sh44 sp76 pd70|Fade
+X3 1.9|Tin RearWall|MX|s22 rt1.0 neu sh20 sp38 pd4|s18 rt3.6 vbri lo.4 sh2 sp8 pd30 d10|Fade
+X3 2.0|InvFront2Bak|MX|s50 rt1.0 vbri sh92 sp92 pd0|s56 rt2.8 vbri sh60 sp76 pd90|Blend:Front 2 Back
+X3 2.1|DlyUpVerbBak|MX|s34 rt0.6 neu sh20 sp40 pd0 rvb6 eb.75/1/45 rb.75/1/13|s50 rt3.2 bri sh36 sp58 pd20|Fbk:Delay Feedback
+X3 2.2|DynamicSwell|MX|s26 rt1.0 neu sh24 sp42 pd6 d92 e280/420/45 r280/420/12|s44 rt4.0 bri sh40 sp58 pd30|p:EnvLR>A.OutLvl:15,12,8 p:EnvLR>B.OutLvl:15,12,7|EchoDly+ReflDly:Delays
+X3 2.3|Steam Bath|MX|s9 rt0.9 vbri lo.4 sh10 sp24 pd0|s11 rt1.1 vbri lo.4 sh14 sp28 pd6|Decay+Live:Steam Valve
+X3 2.4|Clockwise|MX|s14 rt0.4 neu sh16 sp30 pd0 rvb9 e125/250/40 r125/250/14|s14 rt0.5 neu sh16 sp30 pd375|lfo1:0.8:0 lfo2:0.8:1 p:LFO1>A.Reflect.LvlL:2,11,15 p:LFO1>A.Reflect.LvlR:15,11,2 p:LFO2>B.OutLvl:2,11,15|LFO1+LFO2:Rotation Speed
+X3 2.5|Quad Tremolo|MX|s28 rt1.8 neu sh20 sp40 pd4 r1/1/13|s28 rt1.8 neu sh20 sp40 pd4|lfo1:3.2:0 p:LFO1>A.OutLvl:1,12,15 p:LFO1>B.OutLvl:15,12,1|LFO1:Tremolo Speed
+X3 2.6|HipHopSurrnd|MX|s12 rt0.5 bri sh10 sp24 pd0 eb.5/.75/48 rb.5/.75/12|s18 rt0.9 neu sh14 sp32 pd30|Fade
+X3 2.7|Cyber Vortex|MX|s40 rt4.4 bri sh20 sp44 pd0|s44 rt4.8 neu sh24 sp48 pd10|sw1:b.25:50 p:Sw1>A.OutLvl:0,8,15 p:Sw1>B.OutLvl:15,8,0|SwPW:Vortex Ferocity
+X3 2.8|Yodel!!|MX|s66 rt2.4 neu sh28 sp60 pd30|s76 rt3.0 warm sh40 sp70 pd700|Fade+PreDelay@B:Fade/Distance
+X3 2.9|CyberVox|MX|s4 rt0.3 bri sh2 sp6 pd0 e8/13/88 r8/13/13|s36 rt3.0 neu sh26 sp48 pd12|p:EnvLR>A.InLvl:3,11,15 p:EnvLR>B.MidRt:46,28,8|Fade
+X3 3.0|Bombs Away!|MX|s74 rt5 dark lo4 x250 sh36 sp68 pd10|s76 rt6 dark lo4 x250 sh44 sp74 pd40|lfo1:0.13:0 lfo2:0.09:0 p:LFO1>A.LowRt:4,7,9 p:LFO2>B.LowRt:9,7,4|Decay@B:Srrnd Decay;C1=Live:Liveness
+X3 3.1|Brick Kick|MX|s22 rt0.8 neu lo1.5 sh56 sp46 pd0 d95 r18/27/11|s24 rt0.9 neu lo1.5 sh56 sp48 pd8 d95|Live;C1=ReflDly:Master Delay
+X3 3.2|BypasStompFX|MX|s54 rt3.0 bri lo.6 sh36 sp60 pd14|s60 rt3.4 bri lo.6 sh40 sp66 pd30|p:Foot1>A.InLvl:15,6,0 p:Foot2>B.InLvl:15,6,0|Decay
+X3 3.3|StompSwellFX|MX|s50 rt1.6 neu sh30 sp54 pd12|s56 rt1.8 neu sh36 sp60 pd26|p:Foot1>A.MidRt:0,16,32 p:Foot2>B.MidRt:0,16,32|Fade
+X3 3.4|RollinThundr|MX|s76 rt8 dark lo3 sh40 sp74 pd10|s76 rt10 dark lo3 sh70 sp90 pd180|Fade;C1=Decay:Master Decay
+X3 3.5|Dark Cavern|MX|s70 rt6 dark sh34 sp64 pd30 r130/190/9|s76 rt7.5 dull lo1.5 sh42 sp74 pd60|Fade;C1=ReflDly+PreDelay:Master Delay
+X3 3.6|Invertigo|CI|s4 rt0.3 neu rvb0 pd0 r740/740/15|dur740 sl14 neu sh55 d85 pd0|mix100|InvDelay:Inverse Delay
+X3 3.7|Invertigo2|CI|s4 rt0.3 neu rvb0 pd0 r740/740/13|dur740 sl14 neu sh55 d85 pd0|mix100|InvDelay:Inverse Delay
+X3 3.8|Guitar Hero|MX|s72 rt4.0 neu sh36 sp66 pd60 e360/540/30 r180/270/10|s76 rt5.0 warm sh44 sp74 pd90|Fade;C1=Decay:Master Decay
+X3 3.9|Stranglehold|MX|s30 rt0.25 neu sh56 sp60 pd0|s32 rt0.3 neu sh60 sp64 pd10|Fade;C1=Decay:Master Decay
+X3 4.0|Room2/Room2|RR|s24 rt1.5 neu sh24 sp40 pd6|s24 rt1.5 neu sh24 sp40 pd6|-
+X3 4.1|Invrs/Invrs|II|dur300 sl0 neu sh50 d85 pd0|dur300 sl0 neu sh50 d85 pd0|-
+X3 4.2|Chmbr/Invrs|CI|s28 rt1.6 neu sh24 sp42 pd8|dur300 sl0 neu sh50 d85 pd0|-
+X3 4.3|Invrs/Room2|IR|dur300 sl0 neu sh50 d85 pd0|s24 rt1.5 neu sh24 sp40 pd6|-
+X3 4.4|Chmbr/Chmbr|CC|s28 rt1.6 neu sh24 sp42 pd8|s28 rt1.6 neu sh24 sp42 pd8|-
+X3 4.5|Chmbr>Room2|C>R|s28 rt1.6 neu sh24 sp42 pd8|s24 rt1.5 neu sh24 sp40 pd6|-
+X3 4.6|Invrs>Chmbr|I>C|dur300 sl0 neu sh50 d85 pd0|s28 rt1.6 neu sh24 sp42 pd8|-
+X3 4.7|Room2>Chmbr|R>C|s24 rt1.5 neu sh24 sp40 pd6|s28 rt1.6 neu sh24 sp42 pd8|-
+X3 4.8|Invrs>Room2|I>R|dur300 sl0 neu sh50 d85 pd0|s24 rt1.5 neu sh24 sp40 pd6|-
+X3 4.9|Matrix Chmb|MX|s28 rt1.6 neu sh24 sp42 pd8|s32 rt1.8 neu sh28 sp46 pd18|-
