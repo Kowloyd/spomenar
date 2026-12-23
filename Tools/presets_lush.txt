@@ -1,0 +1,12 @@
+L0 0.0|Velvet Hall|RH|s58 rt5.2 warm sh42 sp60 pd28 spin28 d90|set:X.ModDepth=150 mix40|Decay;C1=Live:Brightness;C2=Size:Size;C3=PreDelay:Pre Delay
+L0 0.1|Slow Bloom|RH|s66 rt6.8 neu sh86 sp88 pd20 spin26 d92|set:X.ModDepth=140 mix45|Decay;C1=Shape:Bloom;C2=Live:Brightness
+L0 0.2|Silk Concert|CH|s52 rt4.8 warm lo1.5 sh44 sp62 pd30 spin32 d90|set:Depth=60 mix40|Decay;C1=Spin:Chorus;C2=Live:Brightness
+L0 0.3|Night Basilica|CR|s76 rt8.5 dark sh48 sp74 pd46 spin30|s70 rt7 warm sh52 sp76 pd60;route2 mix45 set:X.ModDepth=150|Blend;C1=Decay:Decay;C2=Live:Brightness
+L0 1.0|Golden Wash|PL|s36 rt5.5 bri sh24 sp46 pd24 spin32 d94 eb.75/1/36|set:X.ModDepth=180 mix40|Decay;C1=Fbk:Echoes;C2=Live:Brightness
+L0 1.1|Liquid Plate|PL|s30 rt4.2 neu sh30 sp44 pd16 spin38 d92|set:X.ModDepth=240 mix40|Decay;C1=Spin:Movement;C2=Size:Size
+L0 2.0|Endless Horizon|RH|s76 rt16 warm sh58 sp90 pd60 spin22 d95|set:X.ModDepth=160 mix50|Decay;C1=Live:Brightness;C2=PreDelay:Distance
+L0 2.1|Cloud Machine|C>R|s64 rt5 warm sh66 sp84 pd40 spin34 e430/610/42|s76 rt9 neu sh60 sp86 pd30 rng18 rate2 d95|mix50|Blend:Near/Far;C1=Decay:Decay;C2=Fbk@A:Repeats
+L0 2.2|Glass Aurora|RH|s70 rt11 vbri lo.8 sh50 sp80 pd40 spin30 d95 r180/270/8|lfo1:0.13:0 lfo2:0.19:5 p:LFO1>A.Reflect.LvlL:4,8,12 p:LFO2>A.Reflect.LvlR:12,8,4 mix45|Decay;C1=Live:Brightness
+L0 3.0|Tidal Drift|CH|s56 rt6 warm sh44 sp62 pd24 spin34 d90|lfo1:0.12:0 lfo2:0.08:0 p:LFO1>A.HighCut:8,11,14 p:LFO2>OutWidth:30,45,60 mix45|LFO1+LFO2:Tide Speed;C1=Decay:Decay
+L0 3.1|Chorus Sky|CH|s50 rt5 bri sh38 sp58 pd20 spin42 d92|set:X.ModDepth=170 mix42|Spin:Chorus;C1=Decay:Decay;C2=Live:Brightness
+L0 3.2|Breathing Space|RH|s68 rt7 warm sh50 sp74 pd30 spin28 d92|set:X.Duck=9 set:X.ModDepth=150 mix50|Decay;C1=Live:Brightness;C2=Size:Size

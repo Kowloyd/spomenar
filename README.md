@@ -2,22 +2,20 @@
 
 Nezavisan stereo reverb u C++20, inspirisan javno dokumentovanom funkcionalnošću procesora Lexicon PCM 90 i kartice Dual Rvb. Kod je pisan iz početka. Projekat nije povezan s kompanijom Lexicon niti ga ona podržava, i ne tvrdi se da zvuči isto kao uređaj.
 
-- 15 algoritama, 450 programa napravljenih prema opisima iz dokumentacije
+- 15 algoritama; 450 programa prema opisima iz dokumentacije i 12 novih u banci **Big Lush**
 - jezgro koristi samo standardnu biblioteku: radi u bilo kojem programu, na bilo kojem sistemu
 - VST3 (Windows, macOS, Linux), AU (macOS) i samostalna aplikacija preko JUCE-a
 - C interfejs za druge jezike
 
-## Najlakši način do VST3 datoteke
+## Instalacija na Windowsu
 
-1. Napravite prazan repozitorijum na GitHubu i pošaljite u njega ovu mapu.
-2. Otvorite karticu **Actions** i sačekajte da se završi posao `build`.
-3. Preuzmite `Atrium90-Windows`, `Atrium90-macOS-universal` ili `Atrium90-Linux`.
-4. VST3 kopirajte u:
-   - Windows: `C:\Program Files\Common Files\VST3`
-   - macOS: `~/Library/Audio/Plug-Ins/VST3` (AU u `Components`)
-   - Linux: `~/.vst3`
+1. Prijavite se na GitHub, otvorite karticu **Actions** i posljednju uspješnu kompilaciju `build`.
+2. Pod **Artifacts** preuzmite `Atrium90-Windows-Installer` i pokrenite `Atrium90-Setup-1.1.0.exe`.
+3. U DAW-u ponovo skenirajte plugine.
 
-Datoteke nisu digitalno potpisane. macOS ih zato može blokirati dok ih ne dozvolite u postavkama privatnosti ili ne potpišete svojim certifikatom.
+Instalacija stavlja VST3 u `C:\Program Files\Common Files\VST3` i, ako želite, samostalnu aplikaciju. Uklanja se kao i svaki drugi program. Datoteka nije digitalno potpisana, pa Windows može prikazati upozorenje.
+
+Ručno: `Atrium90-Windows` sadrži istu VST3 mapu za kopiranje. Za Linux preuzmite `Atrium90-Linux` i kopirajte VST3 u `~/.vst3`. macOS verzija se ne gradi automatski; kod je podržava i može se kompajlirati na Macu.
 
 ## Kompilacija na svom računaru
 
@@ -59,7 +57,7 @@ Cijeli interfejs je u `Source/CApi/atrium90.h`. U C++ projektu dovoljno je dodat
 
 ## Programi
 
-Tabele iz kojih programi nastaju su `Tools/presets_internal.txt` i `Tools/presets_dual.txt`. Poslije izmjene pokrenite `python3 Tools/make_presets.py`. Gotova banka je `Presets/Factory.a90` (čitljiv tekst), a spisak je u `docs/PRESETI.md`.
+Tabele iz kojih programi nastaju su `presets_internal.txt`, `presets_dual.txt` i `presets_lush.txt` u mapi `Tools`. Poslije izmjene pokrenite `python3 Tools/make_presets.py`. Gotova banka je `Presets/Factory.a90` (čitljiv tekst), a spisak je u `docs/PRESETI.md`.
 
 Vrijednosti parametara su nove i izabrane prema opisima, jer dokumentacija ne objavljuje originalne vrijednosti. Imena su preuzeta iz objavljenih spiskova radi snalaženja; za komercijalnu objavu ih treba promijeniti.
 

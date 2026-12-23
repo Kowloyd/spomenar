@@ -153,7 +153,7 @@ void AtriumProcessor::getStateInformation (juce::MemoryBlock& out)
 {
     std::string t = serialise (snapshot());
     for (int cc = 0; cc < 128; ++cc) if (const int p = midi.mapped (cc); p >= 0) t += "cc." + std::to_string (cc) + "=" + paramTable()[(size_t) p].id + "\n";
-    t += std::string ("state.mixlock=") + (mixLock->get() ? "1" : "0") + "\nstate.bypass=" + (bypass->get() ? "1" : "0") + "\n";
+    t += std::string ("state.mixlock=") + juce::String (static_cast<juce::AudioProcessorParameter*> (mixLock)->getValue()).toStdString() + "\nstate.bypass=" + juce::String (static_cast<juce::AudioProcessorParameter*> (bypass)->getValue()).toStdString() + "\n";
     if (presetIndex >= 0 && presetIndex < (int) library.all().size()) t += "state.preset=" + library.all()[(size_t) presetIndex].uid() + "\n";
     out.replaceAll (t.data(), t.size());
 }
@@ -168,8 +168,8 @@ void AtriumProcessor::setStateInformation (const void* data, int size)
     {
         const auto k = line.upToFirstOccurrenceOf ("=", false, false), v = line.fromFirstOccurrenceOf ("=", false, false);
         if (k.startsWith ("cc.")) midi.mapController (k.substring (3).getIntValue(), findParam (v.toStdString()));
-        else if (k == "state.mixlock") mixLock->setValueNotifyingHost (v == "1" ? 1.0f : 0.0f);
-        else if (k == "state.bypass") bypass->setValueNotifyingHost (v == "1" ? 1.0f : 0.0f);
+        else if (k == "state.mixlock") mixLock->setValueNotifyingHost (juce::jlimit (0.0f, 1.0f, v.getFloatValue()));
+        else if (k == "state.bypass") bypass->setValueNotifyingHost (juce::jlimit (0.0f, 1.0f, v.getFloatValue()));
         else if (k == "state.preset") presetIndex = library.find (v.toStdString());
     }
     engine.setMixLock (false);

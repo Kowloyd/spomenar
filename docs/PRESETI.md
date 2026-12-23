@@ -1,6 +1,6 @@
 # Programi
 
-Oznaka je mjesto u dokumentaciji čiji je opis poslužio kao polazište. Algoritam internih programa slijedi iz ključnih riječi u User Guide-u.
+Oznaka je mjesto u dokumentaciji čiji je opis poslužio kao polazište. Banka Big Lush (oznake L0) je potpuno nova.
 
 ## Halls
 
@@ -496,3 +496,20 @@ Oznaka je mjesto u dokumentaciji čiji je opis poslužio kao polazište. Algorit
 | X3 4.7 | Room2>Chmbr | Room2>Chamber | ADJUST | A: neutral room2, 24 m, 1.5 s; B: neutral chamber, 28 m, 1.6 s. |
 | X3 4.8 | Invrs>Room2 | Inverse>Room2 | ADJUST | A: neutral inverse, 300 ms; B: neutral room2, 24 m, 1.5 s. |
 | X3 4.9 | Matrix Chmb | Matrix Chamber | ADJUST | A: neutral chamber, 28 m, 1.6 s; B: neutral surround, 32 m, 1.8 s. |
+
+## Big Lush
+
+| Oznaka | Ime | Algoritam | ADJUST | Opis |
+|---|---|---|---|---|
+| L0 0.0 | Velvet Hall | Random Hall | Decay | warm random hall, 58 m, 5.2 s. |
+| L0 0.1 | Slow Bloom | Random Hall | Decay | neutral random hall, 66 m, 6.8 s. |
+| L0 0.2 | Silk Concert | Concert Hall | Decay | warm concert hall, 52 m, 4.8 s. |
+| L0 0.3 | Night Basilica | Chamber/Room | Blend | A: dark chamber, 76 m, 8.5 s; B: warm room, 70 m, 7 s. |
+| L0 1.0 | Golden Wash | Rich Plate | Decay | bright rich plate, 36 m, 5.5 s, echoes; tempo-locked. |
+| L0 1.1 | Liquid Plate | Rich Plate | Decay | neutral rich plate, 30 m, 4.2 s. |
+| L0 2.0 | Endless Horizon | Random Hall | Decay | warm random hall, 76 m, 16 s. |
+| L0 2.2 | Glass Aurora | Random Hall | Decay | very bright random hall, 70 m, 11 s, reflections. |
+| L0 3.0 | Tidal Drift | Concert Hall | Tide Speed | warm concert hall, 56 m, 6 s. |
+| L0 3.1 | Chorus Sky | Concert Hall | Chorus | bright concert hall, 50 m, 5 s. |
+| L0 3.2 | Breathing Space | Random Hall | Decay | warm random hall, 68 m, 7 s. |
+| L0 2.1 | Cloud Machine | Chamber>Room2 | Near/Far | A: warm chamber, 64 m, 5 s, echoes; B: neutral room2, 76 m, 9 s. |

@@ -1,6 +1,6 @@
 # Izvještaj o testiranju
 
-Okruženje: Linux x86-64, GCC 13.3, Release. Naredba: `build/a90tests`. Rezultat: **12343 provjera, 0 neuspješnih**.
+Okruženje: Linux x86-64, GCC 13.3, Release. Naredba: `build/a90tests`. Rezultat: **12638 provjera, 0 neuspješnih**.
 
 | Provjera | Rezultat |
 |---|---|
@@ -10,7 +10,7 @@ Okruženje: Linux x86-64, GCC 13.3, Release. Naredba: `build/a90tests`. Rezultat
 | Delay, Attack, Shelf, DryDly, Decay Lvl, Spatial EQ, kompresor/ekspander, Infinite | djeluju kako su opisani |
 | AR Env, Latch, Sw, S&Hold, Mod Delay | ponašanje prema str. 3-16 do 3-19 |
 | Freeze | promjena nivoa ispod 1 dB u minuti |
-| 450 programa | ispravan izlaz, nivo odjeka od -18,7 do 3,7 dB, ADJUST na 0 i 100 %, snimanje i učitavanje |
+| 462 programa | ispravan izlaz, nivo odjeka od -18,7 do 3,7 dB, ADJUST na 0 i 100 %, snimanje i učitavanje |
 | 120 nasumičnih postavki sa ekstremnim vrijednostima | bez nestabilnosti |
 | 2,5 minuta odjeka na najdužem vremenu | nivo samo opada |
 | Promjena programa i automatizacija | bez skokova u signalu |
@@ -19,9 +19,11 @@ Okruženje: Linux x86-64, GCC 13.3, Release. Naredba: `build/a90tests`. Rezultat
 | ThreadSanitizer, AddressSanitizer, UBSan (dio testova) | bez nalaza |
 | Opterećenje | oko 1-6 % jednog jezgra na 48 kHz; do oko 23 % na 192 kHz za najteže algoritme |
 
-**GitHub Actions (22. 12. 2026):** Windows i Linux su kompajlirani sa stvarnim JUCE-om 8.0.4 (VST3 i samostalna aplikacija) i testovi jezgra prolaze na oba sistema.
+**Plugin sa stvarnim JUCE-om 8.0.4 (Linux, bez DAW-a):** zvuk u 32 i 64 bita, vraćanje sačuvanog stanja (svi parametri, veze, tempo, MIDI mape), bypass i promjena programa bez skokova, automatizacija algoritma, mono ulaz, 44,1-192 kHz, blokovi veći od najavljenih, otvaranje i zatvaranje prozora.
 
-**Nije provjereno:** macOS (GitHub nije imao slobodan računar), učitavanje i rad u DAW-u, stvarni izgled GUI-ja, poređenje sa uređajem i proba slušanjem.
+**GitHub Actions:** pri svakoj izmjeni gradi Windows i Linux, pokreće testove jezgra, a Windows VST3 provjerava programom pluginval (strogost 8).
+
+**Nije provjereno:** rad u konkretnom DAW-u, macOS, poređenje sa uređajem i proba slušanjem.
 
 ## Impulsni odziv (`python3 Tests/measure.py`)
 

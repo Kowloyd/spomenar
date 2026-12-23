@@ -20,6 +20,25 @@ jobs:
       - run: cmake -B build -DCMAKE_BUILD_TYPE=Release -DA90_BUILD_PLUGIN=ON
       - run: cmake --build build --config Release --parallel
       - run: ctest --test-dir build -C Release --output-on-failure
+      - name: Validate the VST3 with pluginval
+        if: runner.os == 'Windows'
+        shell: bash
+        run: |
+          curl -fsSL -o pluginval.zip https://github.com/Tracktion/pluginval/releases/download/v1.0.3/pluginval_Windows.zip
+          7z x -y pluginval.zip > /dev/null
+          ./pluginval.exe --strictness-level 8 --validate-in-process --validate "$(cygpath -w "$PWD/build/Atrium90Plugin_artefacts/Release/VST3/Atrium 90.vst3")"
+      - name: Build the installer
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress; if ($LASTEXITCODE) { exit 1 } }
+          & $iscc Installer\Atrium90.iss; if ($LASTEXITCODE) { exit 1 }
+      - uses: actions/upload-artifact@v4
+        if: runner.os == 'Windows'
+        with:
+          name: Atrium90-Windows-Installer
+          path: build/installer/*.exe
       - uses: actions/upload-artifact@v4
         with:
           name: Atrium90-${{ matrix.name }}

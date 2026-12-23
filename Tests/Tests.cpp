@@ -244,7 +244,7 @@ static void clickFree()
 }
 static void allPresets()
 {
-    CHECK (factoryPresets().size() == 450, "%zu", factoryPresets().size()); double loud = -200, quiet = 200;
+    CHECK (factoryPresets().size() == 462, "%zu", factoryPresets().size()); double loud = -200, quiet = 200;
     const Buf in = noise (48000 * 3, 36000, 21, 0.4);
     for (const auto& p : factoryPresets())
     {
@@ -307,11 +307,11 @@ static void midi()
 static void presetLibrary()
 {
     const auto dir = std::filesystem::temp_directory_path() / "a90_test_library"; std::filesystem::remove_all (dir); PresetManager m (dir.string());
-    CHECK (m.all().size() == 450 && m.banks().size() == 9, "%zu banks", m.banks().size()); CHECK (! m.search ("vocal plate").empty() && m.search ("zzzz").empty(), "search"); CHECK (m.search ("", "Plates").size() == 50, "bank filter");
-    Preset p = preset ("Deep Blue"); p.name = "Moja / dvorana"; p.category = "Test"; p.sound.raw[A (mSize)] = 77.5; const int i = m.saveUser (p); CHECK (i >= 450, "save"); if (i < 0) return;
+    CHECK (m.all().size() == 462 && m.banks().size() == 10, "%zu banks", m.banks().size()); CHECK (! m.search ("vocal plate").empty() && m.search ("zzzz").empty(), "search"); CHECK (m.search ("", "Plates").size() == 50, "bank filter");
+    Preset p = preset ("Deep Blue"); p.name = "Moja / dvorana"; p.category = "Test"; p.sound.raw[A (mSize)] = 77.5; const int i = m.saveUser (p); CHECK (i >= 462, "save"); if (i < 0) return;
     CHECK (m.all()[(size_t) i].name == p.name && std::abs (m.all()[(size_t) i].sound.raw[A (mSize)] - 77.5) < 1e-9, "reload");
     m.setFavourite (i, true); m.setFavourite (3, true); { PresetManager again (dir.string()); CHECK (again.search ("", {}, true).size() == 2, "favourites persist"); }
-    const auto out = (dir / "export.txt").string(); CHECK (m.exportFile (i, out), "export"); CHECK (m.removeUser (i) && m.all().size() == 450, "delete"); CHECK (m.importFile (out) == 1 && m.all().size() == 451, "import");
+    const auto out = (dir / "export.txt").string(); CHECK (m.exportFile (i, out), "export"); CHECK (m.removeUser (i) && m.all().size() == 462, "delete"); CHECK (m.importFile (out) == 1 && m.all().size() == 463, "import");
     CHECK (! m.removeUser (0), "factory presets are protected"); Preset bad; CHECK (! parsePreset ("name=x", bad) && ! parsePreset ("algorithm=Nope", bad) && ! parsePreset ("algorithm=Plate\nA.Size=abc", bad), "bad input must be rejected"); std::filesystem::remove_all (dir);
 }
 static void cpu()

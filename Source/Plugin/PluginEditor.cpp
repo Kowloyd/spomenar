@@ -71,7 +71,7 @@ public:
         g.setFont (AtriumLook::font (13.0f)); g.setColour (theme::amber.withAlpha (0.75f));
         juce::String line (algorithmTable()[(size_t) preset.sound.algorithm].name);
         if (! preset.bank.empty()) line << "   |   " << juce::String::fromUTF8 ((preset.bank + ": " + preset.category).c_str());
-        if (! preset.reference.empty()) line << "   |   after " << juce::String (preset.reference);
+        if (! preset.reference.empty() && preset.reference[0] != 'L') line << "   |   after " << juce::String (preset.reference);
         g.drawText (line, r.removeFromTop (18), juce::Justification::centredLeft);
         g.drawText (shown >= 0 ? juce::String (paramName (shown, preset.sound.algorithm)) + "  " + juce::String (paramText (shown, preset.sound.raw[shown], preset.sound.raw, preset.sound.algorithm)) : juce::String::fromUTF8 (preset.description.c_str()), r, juce::Justification::centredLeft, true);
         const float v[] { proc.engine.meters.inL.load(), proc.engine.meters.inR.load(), proc.engine.meters.outL.load(), proc.engine.meters.outR.load() }; const char* n[] { "IN L", "IN R", "OUT L", "OUT R" };

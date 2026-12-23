@@ -4,13 +4,15 @@ if(APPLE AND NOT CMAKE_OSX_ARCHITECTURES)
   set(CMAKE_OSX_ARCHITECTURES "x86_64;arm64" CACHE STRING "" FORCE)
 endif()
 set(CMAKE_OSX_DEPLOYMENT_TARGET "10.15" CACHE STRING "")
-project(Atrium90 VERSION 1.0.0 LANGUAGES C CXX)
+project(Atrium90 VERSION 1.1.0 LANGUAGES C CXX)
 
 option(A90_BUILD_PLUGIN "Build VST3 / AU / Standalone with JUCE" OFF)
 option(A90_BUILD_TESTS  "Build tests and tools" ON)
 set(A90_JUCE_PATH "" CACHE PATH "Existing JUCE checkout (empty = download)")
 set(A90_JUCE_TAG "8.0.4" CACHE STRING "JUCE tag to download")
 
+# Static MSVC runtime: users need no Visual C++ redistributable.
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)

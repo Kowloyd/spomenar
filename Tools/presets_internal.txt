@@ -38,7 +38,7 @@ P0 3.6|For The Toms|AM|s44 rt1.5 dark pd4 d95|dl-2|Live+Size:Room Type
 P0 3.7|Synth Hall|CH|s52 rt4.6 neu sh46 sp56 pd18 spin36||Decay
 P0 3.8|ShortReverse|CH|s36 rt0.3 neu sh100 sp62 pd0|mix100|Shape
 P0 3.9|GtrBalladBPM|RH|s30 rt2.0 warm sh30 sp40 pd20 rb.5/.75/11 eb1/1/28||HighCut
-P0 4.0|Tidal Hall|CH|s50 rt3.4 warm sh44 sp56 pd18|lfo1:0.15:0 p:LFO1>A.HighCut:4,8,15 p:LFO1>OutWidth:10,45,85|LFO1:LFO1 Rate
+P0 4.0|Tidal Hall|CH|s50 rt3.4 warm sh44 sp56 pd18|lfo1:0.15:0 p:LFO1>A.HighCut:4,8,15 p:LFO1>OutWidth:25,45,65|LFO1:LFO1 Rate
 P0 4.1|Dream Hall|RH|s54 rt4.0 vbri sh42 sp58 pd26 r210/330/11|lfo1:0.4:6 lfo2:0.3:6 p:LFO1>A.Reflect.LvlL:4,10,13 p:LFO2>A.Reflect.LvlR:13,10,4|LFO1+LFO2:LFO1 & LFO2 Rates
 P0 4.2|PumpVerb|CH|s36 rt1.1 neu sh54 sp58 pd0|comp:-34:8 exp:-42:3|Decay
 P0 4.3|PanHallBPM|RH|s34 rt2.2 neu sh34 sp44 pd14|lfo1:b4:0 p:LFO1>OutWidth:15,45,80|Tempo:Tap Rate

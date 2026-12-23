@@ -18,7 +18,7 @@ std::string serialise (const Preset&);
 bool parsePreset (std::string_view text, Preset& out, std::string* error = nullptr);
 std::vector<Preset> parseBank (std::string_view text, std::string* error = nullptr);   // several [preset] blocks
 
-const std::vector<Preset>& factoryPresets();      // 450 programs, see docs/PRESETI.md
+const std::vector<Preset>& factoryPresets();      // 462 programs, see docs/PRESETI.md
 
 // Library with search, favourites and import/export. Message thread only.
 class PresetManager
